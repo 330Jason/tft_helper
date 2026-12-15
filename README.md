@@ -13,7 +13,11 @@
 
 `.github/workflows/update-and-deploy.yml` 每天台灣時間 03:17 自動執行（也可以在 Actions 分頁按「Run workflow」手動跑）：
 
-1. **遊戲內容**：`scripts/build_data.py` 從 [CommunityDragon](https://communitydragon.org) 抓最新的英文與繁中資料，整理出當季的角色、羈絆、散件、成裝、紋章、聖光裝備、神器、海克斯增幅 → `site/data/game.json`。改版後會自動換成新數值。
+1. **遊戲內容**：`scripts/build_data.py` 抓 Riot 官方 [Data Dragon](https://ddragon.leagueoflegends.com)（英文＋繁中名稱、費用、圖示）與 [CommunityDragon](https://communitydragon.org)（合成表），整理出當季的角色、羈絆、散件、成裝、紋章、聖光裝備、神器、海克斯增幅 → `site/data/game.json`。
+   - Data Dragon 沒有「角色屬於哪些羈絆」和「羈絆門檻」，所以 Set 19 這部分放在 `config/set19.json`。
+   - TFT 在 2026 年底改用獨立客戶端，CommunityDragon 目前停在 Set 18；等它更新到新賽季，程式會自動改用它的完整資料。
+   - **下一個賽季（Set 20）開始時**，如果 CommunityDragon 還沒跟上，需要新增 `config/set20.json`（格式照抄 set19），不然網站還是能用，只是看不到羈絆。
+   - `debug/cdragon_summary.json` 記錄每天抓到的原始資料概況，方便除錯。
 2. **陣容強度**：
    - 有設定 `RIOT_API_KEY` 時：`scripts/riot_stats.py` 抓高分段（預設台服＋韓服的大師以上）對局，自動統計陣容、主C出裝、平均名次 → `site/data/stats.json`，累積到足夠場數後自動取代初始陣容庫。
    - 沒有 key 時：使用 `config/curated_comps.json`（19.1 版本的初始陣容庫）。
