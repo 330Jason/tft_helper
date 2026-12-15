@@ -4,6 +4,7 @@ Names follow Set 19; ids/traits are made up where unknown. Not real game data.""
 import json, os, random, sys
 
 out = sys.argv[1] if len(sys.argv) > 1 else "tests/fixture"
+DD = "--ddragon" in sys.argv  # mimic late 2026: CommunityDragon stuck on Set 18, Data Dragon has Set 19
 os.makedirs(out, exist_ok=True)
 random.seed(19)
 
@@ -136,8 +137,57 @@ def build(lang):
 
 
 for lang, fn in (("en", "en_us.json"), ("zh", "zh_tw.json")):
+    data = build(lang)
+    if DD:
+        for sd in data["setData"]:
+            if sd["number"] == 19:
+                sd["number"], sd["mutator"] = 18, sd["mutator"].replace("19", "18")
     with open(os.path.join(out, fn), "w", encoding="utf-8") as f:
-        json.dump(build(lang), f, ensure_ascii=False)
+        json.dump(data, f, ensure_ascii=False)
+
+
+def dd_id(n, suffix=""):
+    return "DA_" + n.replace(" ", "").replace("'", "").replace(".", "").replace("&", "") + suffix + "19"
+
+
+def build_dd(lang):
+    zh = lang == "zh"
+    img = lambda i, g: {"full": i + ".png", "group": g}
+    champ, trait, item, aug = {}, {}, {}, {}
+    for n, cost, ts in UNITS:
+        if not ts or cost > 7:
+            continue
+        cid = dd_id(n, ts[0].replace("/", "").replace(" ", "") if n == "Akali" else "")
+        champ[cid] = {"id": cid, "name": ("中" + n) if zh else n, "tier": cost, "cost": cost, "image": img(cid, "tft-champion")}
+    for t in TRAITS:
+        tid = dd_id(t)
+        trait[tid] = {"id": tid, "name": ZH_T.get(t, t) if zh else t, "image": img(tid, "tft-trait")}
+    for k, en in COMP_EN.items():
+        iid = "DA_Component_" + k
+        item[iid] = {"id": iid, "name": ZH_C[k] if zh else en, "image": img(iid, "tft-item")}
+    for en in COMPLETED:
+        iid = "DA_" + en.replace(" ", "").replace("'", "")
+        item[iid] = {"id": iid, "name": ZH_I.get(en, "中" + en) if zh else en, "image": img(iid, "tft-item")}
+    item["DA_InfinityEdgeRadiant"] = {"id": "DA_InfinityEdgeRadiant", "name": "光明無盡之刃" if zh else "Radiant Infinity Edge", "image": img("r", "tft-item")}
+    item["DA_Jazz19_Emblem"] = {"id": "DA_Jazz19_Emblem", "name": "爵士紋章" if zh else "Jazz Emblem", "image": img("e", "tft-item")}
+    item["DA_Artifact_InfinityForce"] = {"id": "DA_Artifact_InfinityForce", "name": "無盡之力" if zh else "Infinity Force", "image": img("a", "tft-item")}
+    item["DA_Bard19_UniqueItem"] = {"id": "DA_Bard19_UniqueItem", "name": "巴德的笛子" if zh else "Bard's Flute", "image": img("u", "tft-item")}
+    for aid, en, desc in [("DA_19_JazzCrown", "Jazz Crown", "Gain a Jazz Emblem and a Lucian."),
+                          ("DA_19_BeachPopCirclet", "Beach Pop Circlet", "Gain a Beach Pop Emblem."),
+                          ("DA_RichGetRicher", "Rich Get Richer", "Gain 12 gold. Your max interest is 7."),
+                          ("DA_GlassCannon_Silver", "Glass Cannon I", "Your Rock solid team... gains 10% damage.")]:
+        aug[aid] = {"id": aid, "name": ("中" + en) if zh else en, "description": desc, "image": img(aid, "tft-augment")}
+    return {"champ": champ, "trait": trait, "item": item, "aug": aug}
+
+
+if DD:
+    for loc, lang in (("en_US", "en"), ("zh_TW", "zh")):
+        d = os.path.join(out, "ddragon", loc)
+        os.makedirs(d, exist_ok=True)
+        data = build_dd(lang)
+        for k, fn in (("champ", "tft-champion.json"), ("trait", "tft-trait.json"), ("item", "tft-item.json"), ("aug", "tft-augments.json")):
+            with open(os.path.join(d, fn), "w", encoding="utf-8") as f:
+                json.dump({"type": fn[:-5], "version": "local", "data": data[k]}, f, ensure_ascii=False)
 with open(os.path.join(out, "content-metadata.json"), "w") as f:
     json.dump({"version": "16.24.000.0000"}, f)
 print("fixture written to", out)

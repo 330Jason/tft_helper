@@ -146,7 +146,8 @@ function itemsResults() {
   <div class="grid">${of('completed').map(itemCell).join('')}</div>
   ${section('紋章', 'emblem')}
   ${section('聖光裝備', 'radiant')}
-  ${section('神器（奧恩）', 'artifact')}`;
+  ${section('神器（奧恩）', 'artifact')}
+  ${section('其他道具', 'special')}`;
 }
 
 // ---------------------------------------------------------------- tab: augments

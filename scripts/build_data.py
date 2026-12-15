@@ -23,6 +23,8 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(ROOT, "site", "data")
 CONFIG = os.path.join(ROOT, "config")
 CDRAGON = os.environ.get("CDRAGON_BASE", "https://raw.communitydragon.org/latest")
+DDRAGON = "https://ddragon.leagueoflegends.com"
+DD_FILES = {"champ": "tft-champion.json", "trait": "tft-trait.json", "item": "tft-item.json", "aug": "tft-augments.json"}
 ASSET_BASE = CDRAGON + "/game/"
 
 COMPONENTS = [
@@ -37,6 +39,42 @@ def fetch_json(url):
     req = urllib.request.Request(url, headers={"User-Agent": "tft-helper-data-bot"})
     with urllib.request.urlopen(req, timeout=120) as r:
         return json.loads(r.read().decode("utf-8"))
+
+
+def load_ddragon(local_dir):
+    """Riot's official Data Dragon: names (en + zh_TW), costs and icons for the live set."""
+    out = {"en": {}, "zh": {}, "version": ""}
+    if local_dir:
+        p = os.path.join(local_dir, "ddragon")
+        if not os.path.isdir(p):
+            return None
+        out["version"] = "local"
+        for lang, loc in (("en", "en_US"), ("zh", "zh_TW")):
+            for k, fn in DD_FILES.items():
+                with open(os.path.join(p, loc, fn), encoding="utf-8") as f:
+                    out[lang][k] = json.load(f)["data"]
+        return out
+    try:
+        ver = fetch_json(DDRAGON + "/api/versions.json")[0]
+        out["version"] = ver
+        for lang, loc in (("en", "en_US"), ("zh", "zh_TW")):
+            for k, fn in DD_FILES.items():
+                out[lang][k] = fetch_json("%s/cdn/%s/data/%s/%s" % (DDRAGON, ver, loc, fn))["data"]
+        return out
+    except Exception as e:  # Data Dragon down: CommunityDragon alone still works for older sets
+        print("  ! Data Dragon unavailable: %s" % e, file=sys.stderr)
+        return None
+
+
+def dd_set_number(dd):
+    nums = collections.Counter()
+    for cid in dd["en"]["champ"]:
+        for n in set(re.findall(r"(?<!\d)(\d{2})(?!\d)", cid)):
+            nums[int(n)] += 1
+    if not nums:
+        return 0
+    n, c = nums.most_common(1)[0]
+    return n if c >= len(dd["en"]["champ"]) * 0.6 else 0
 
 
 def load_sources(local_dir):
@@ -305,6 +343,136 @@ def build_game(en, zh):
     }
 
 
+def standard_recipes(cd_en):
+    """English name -> (componentNameA, componentNameB) for the standard items, taken from CommunityDragon.
+    Recipes of the core items have not changed for many sets, so an older set's data is fine here."""
+    names = {it.get("apiName"): it.get("name") for it in cd_en.get("items", [])}
+    comp_names = {names.get(c) for c in COMPONENTS if names.get(c)}
+    rec = {}
+    for it in cd_en.get("items", []):
+        api, comp = it.get("apiName") or "", it.get("composition") or []
+        if api.startswith("TFT_Item_") and len(comp) == 2 and all(c in COMPONENTS for c in comp) and it.get("name"):
+            rec.setdefault(norm(it["name"]), (names.get(comp[0]), names.get(comp[1])))
+    return rec, comp_names
+
+
+def dd_img(dd, entry):
+    im = entry.get("image") or {}
+    if not im.get("full"):
+        return ""
+    return "%s/cdn/%s/img/%s/%s" % (DDRAGON, dd["version"], im.get("group", "tft-item"), im["full"])
+
+
+def build_game_ddragon(dd, cd_en, num, cfg):
+    en, zh = dd["en"], dd["zh"]
+    cfg_traits = cfg.get("traits", {}) if cfg else {}
+    cfg_units = cfg.get("units", {}) if cfg else {}
+
+    traits, trait_by_name = [], {}
+    for tid, t in en["trait"].items():
+        z = zh["trait"].get(tid, {})
+        bps = None
+        for k, v in cfg_traits.items():
+            if norm(k) == norm(t.get("name")):
+                bps = v
+        traits.append({"id": tid, "name": z.get("name") or t["name"], "en": t["name"], "icon": dd_img(dd, t),
+                       "breakpoints": bps or [1], "desc": clean_desc(z.get("description") or t.get("description") or "")})
+        trait_by_name.setdefault(norm(t["name"]), tid)
+
+    units, missing_traits = [], []
+    for cid, c in en["champ"].items():
+        z = zh["champ"].get(cid, {})
+        spec = None
+        for k, v in cfg_units.items():
+            if norm(k) == norm(c.get("name")):
+                spec = v
+        if isinstance(spec, dict):  # same name, several versions (e.g. two Akalis)
+            spec = next((v for hint, v in spec.items() if norm(hint) in norm(cid)), None)
+        tids = [trait_by_name.get(norm(n)) for n in (spec or [])]
+        tids = [t for t in tids if t]
+        if not tids:
+            missing_traits.append(c.get("name"))
+        units.append({"id": cid, "name": z.get("name") or c["name"], "en": c["name"], "cost": c.get("cost") or c.get("tier") or 0,
+                      "traits": tids, "icon": dd_img(dd, c), "role": "", "ability": {"name": "", "desc": ""}})
+    if missing_traits:
+        print("  ! no trait data for: %s (add them to config/set%s.json)" % (", ".join(missing_traits), num))
+
+    recipes, comp_names = standard_recipes(cd_en)
+    comp_id_by_name = {}
+    items = []
+    for iid, it in en["item"].items():
+        name = (it.get("name") or "").strip()
+        if not name:
+            continue
+        z = zh["item"].get(iid, {})
+        entry = {"id": iid, "name": (z.get("name") or name).strip(), "en": name, "icon": dd_img(dd, it),
+                 "desc": clean_desc(z.get("description") or it.get("description") or "")[:500]}
+        n = norm(name)
+        if "Component" in iid or name in comp_names:
+            entry["kind"] = "component"
+            comp_id_by_name[norm(name)] = iid
+        elif "Emblem" in iid or name.endswith("Emblem"):
+            entry["kind"] = "emblem"
+            t = trait_by_name.get(norm(re.sub(r"\s*Emblem$", "", name)))
+            if t:
+                entry["trait"] = t
+        elif "Radiant" in iid or name.startswith("Radiant "):
+            entry["kind"] = "radiant"
+            entry["_base"] = norm(re.sub(r"^Radiant\s+", "", name))
+        elif iid.startswith("DA_Artifact_") or "Artifact" in iid:
+            entry["kind"] = "artifact"
+        elif n in recipes:
+            entry["kind"] = "completed"
+            entry["_recipe"] = recipes[n]
+        else:
+            entry["kind"] = "special"
+        items.append(entry)
+    completed_by_name = {norm(i["en"]): i["id"] for i in items if i["kind"] == "completed"}
+    for i in items:
+        if "_recipe" in i:
+            r = [comp_id_by_name.get(norm(x or "")) for x in i.pop("_recipe")]
+            if all(r):
+                i["recipe"] = r
+        if "_base" in i:
+            b = completed_by_name.get(i.pop("_base"))
+            if b:
+                i["base"] = b
+    # one entry per (kind, name)
+    seen, uniq = set(), []
+    for i in items:
+        k = (i["kind"], norm(i["en"]))
+        if k not in seen:
+            seen.add(k)
+            uniq.append(i)
+    items = uniq
+
+    augments = []
+    trait_names = sorted(((t["en"], t["id"]) for t in traits if len(t["en"]) > 2), key=lambda x: -len(x[0]))
+    for aid, a in en["aug"].items():
+        name = (a.get("name") or "").strip()
+        if not name:
+            continue
+        z = zh["aug"].get(aid, {})
+        desc_en = a.get("description") or ""
+        assoc = []
+        if re.search(r"(?<!\d)%s(?!\d)" % num, aid) or "Emblem" in desc_en:
+            for tn, tid in trait_names:
+                if re.search(r"\b%s\b" % re.escape(tn), desc_en) and tid not in assoc:
+                    assoc.append(tid)
+        tier = 3 if re.search(r"Prismatic|III$", aid) else 2 if re.search(r"Gold|II$", aid) else 1 if re.search(r"Silver|I$", aid) else None
+        augments.append({"id": aid, "name": (z.get("name") or name).strip(), "en": name, "icon": dd_img(dd, a),
+                         "desc": clean_desc(z.get("description") or desc_en)[:500], "tier": tier, "traits": assoc[:2]})
+
+    set_name = cfg.get("name") if cfg else None
+    units.sort(key=lambda u: (u["cost"], u["en"]))
+    traits.sort(key=lambda t: t["en"])
+    order = {"component": 0, "completed": 1, "emblem": 2, "radiant": 3, "artifact": 4, "special": 5}
+    items.sort(key=lambda i: (order[i["kind"]], i["en"]))
+    augments.sort(key=lambda a: a["en"])
+    return {"set": {"number": num, "mutator": "TFTSet%s" % num, "name": set_name or "Set %s" % num, "source": "ddragon"},
+            "units": units, "traits": traits, "items": items, "augments": augments}
+
+
 def rank_api(api, num):
     """Higher = more likely the current version of an item."""
     m = re.match(r"TFT(\d+)_", api)
@@ -404,13 +572,26 @@ def main():
 
     en, zh, cmeta = load_sources(args.local)
     write_diagnostics(en)
-    game = build_game(en, zh)
+    dd = load_ddragon(args.local)
+    cd_num = pick_set(en).get("number", 0)
+    dd_num = dd_set_number(dd) if dd else 0
+    if dd_num > cd_num:
+        # The TFT client left the League client in late 2026; CommunityDragon can lag behind the live set.
+        cfg_path = os.path.join(CONFIG, "set%s.json" % dd_num)
+        cfg = json.load(open(cfg_path, encoding="utf-8")) if os.path.exists(cfg_path) else None
+        print("Using Data Dragon %s for Set %s (CommunityDragon has Set %s)%s" % (
+            dd["version"], dd_num, cd_num, "" if cfg else " - no config/set%s.json, traits will be empty" % dd_num))
+        game = build_game_ddragon(dd, en, dd_num, cfg)
+        cmeta = {"version": dd["version"]}
+    else:
+        game = build_game(en, zh)
     counts = {
         "units": len(game["units"]), "traits": len(game["traits"]), "augments": len(game["augments"]),
         **{k: sum(1 for i in game["items"] if i["kind"] == k)
            for k in ("component", "completed", "emblem", "radiant", "artifact")},
     }
     print("Set %s (%s): %s" % (game["set"]["number"], game["set"]["mutator"], json.dumps(counts)))
+    counts["special"] = sum(1 for i in game["items"] if i["kind"] == "special")
     if counts["units"] < 20 or counts["completed"] < 20:
         raise SystemExit("Sanity check failed (too few units/items) - keeping previous data")
 
