@@ -41,7 +41,8 @@ jobs:
         run: |
           git config user.name "tft-helper-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A site/data cache
+          git add -A site/data
+          if [ -d cache ]; then git add -A cache; fi
           if git diff --cached --quiet -- site/data/game.json site/data/comps.json site/data/stats.json cache; then
             echo "No data changes."
             git reset -q
