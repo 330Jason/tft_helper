@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#111315" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#f3f2ef" media="(prefers-color-scheme: light)">
+<title>聯盟戰棋小幫手</title>
+<meta name="description" content="勾選目前手上的棋子、裝備與海克斯增幅，依當前版本資料找出最適合轉的陣容與出裝。資料每天自動更新。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="manifest" href="manifest.webmanifest">
+</head>
+<body>
+<header class="top">
+  <div class="brand">
+    <h1>聯盟戰棋小幫手</h1>
+    <p id="dataline">載入資料中…</p>
+  </div>
+  <button id="reset" class="ghost" type="button">新的一局</button>
+</header>
+
+<div class="stagebar" role="group" aria-label="目前階段">
+  <span>階段</span>
+  <div class="seg" id="stage">
+    <button type="button" data-s="2">2</button>
+    <button type="button" data-s="3">3</button>
+    <button type="button" data-s="4">4</button>
+    <button type="button" data-s="5">5+</button>
+  </div>
+</div>
+
+<main id="view" aria-live="polite"><p class="loading">載入資料中…</p></main>
+
+<button id="peek" class="peek" type="button" hidden></button>
+
+<nav class="tabs" id="tabs">
+  <button type="button" data-tab="units"><b>棋子</b><small id="n-units"></small></button>
+  <button type="button" data-tab="items"><b>裝備</b><small id="n-items"></small></button>
+  <button type="button" data-tab="augs"><b>增幅</b><small id="n-augs"></small></button>
+  <button type="button" data-tab="recs"><b>推薦陣容</b><small></small></button>
+</nav>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>

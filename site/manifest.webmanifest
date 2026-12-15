@@ -1,0 +1,10 @@
+{
+  "name": "聯盟戰棋小幫手",
+  "short_name": "戰棋小幫手",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#111315",
+  "theme_color": "#111315",
+  "lang": "zh-Hant-TW",
+  "icons": [{"src": "icon.svg", "sizes": "any", "type": "image/svg+xml"}]
+}

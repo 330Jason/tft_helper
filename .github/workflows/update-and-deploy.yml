@@ -1,0 +1,69 @@
+name: Update data & deploy
+
+on:
+  schedule:
+    - cron: "17 19 * * *"   # every day 03:17 Taipei time (19:17 UTC)
+  workflow_dispatch:        # "Run workflow" button on the Actions tab
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: update-and-deploy
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Riot API stats (only if RIOT_API_KEY secret is set)
+        continue-on-error: true
+        env:
+          RIOT_API_KEY: ${{ secrets.RIOT_API_KEY }}
+          RIOT_PLATFORMS: ${{ vars.RIOT_PLATFORMS }}
+        run: python scripts/riot_stats.py
+
+      - name: Build game data from CommunityDragon
+        run: python scripts/build_data.py
+
+      - name: Commit data changes
+        run: |
+          git config user.name "tft-helper-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A site/data cache
+          if git diff --cached --quiet -- site/data/game.json site/data/comps.json site/data/stats.json cache; then
+            echo "No data changes."
+            git reset -q
+            git checkout -- site/data/meta.json 2>/dev/null || true
+          else
+            git commit -m "data: update $(date -u +%F)"
+            git pull --rebase --autostash -q || true
+            git push
+          fi
+
+      - uses: actions/configure-pages@v5
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: site
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
