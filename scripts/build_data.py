@@ -11,6 +11,7 @@ Usage:
   python scripts/build_data.py --local DIR          # read DIR/en_us.json and DIR/zh_tw.json (tests)
 """
 import argparse
+import collections
 import datetime as dt
 import json
 import os
@@ -402,6 +403,7 @@ def main():
     args = ap.parse_args()
 
     en, zh, cmeta = load_sources(args.local)
+    write_diagnostics(en)
     game = build_game(en, zh)
     counts = {
         "units": len(game["units"]), "traits": len(game["traits"]), "augments": len(game["augments"]),
@@ -432,6 +434,37 @@ def main():
     write(os.path.join(OUT, "game.json"), game)
     write(os.path.join(OUT, "comps.json"), comps)
     write(os.path.join(OUT, "meta.json"), meta)
+
+
+def write_diagnostics(en):
+    """Small summary of the raw CommunityDragon file, committed for debugging parser issues."""
+    sets = []
+    for s in en.get("setData") or []:
+        sets.append({
+            "mutator": s.get("mutator"), "number": s.get("number"), "name": s.get("name"),
+            "keys": sorted(s.keys()), "champions": len(s.get("champions") or []),
+            "sampleChampions": [c.get("apiName") for c in (s.get("champions") or [])[:6]],
+            "traits": len(s.get("traits") or []),
+            "augments": len(s.get("augments") or []) if isinstance(s.get("augments"), list) else s.get("augments"),
+            "items": len(s.get("items") or []) if isinstance(s.get("items"), list) else s.get("items"),
+        })
+    prefixes = collections.Counter()
+    samples = collections.defaultdict(list)
+    for it in en.get("items") or []:
+        api = it.get("apiName") or ""
+        m = re.match(r"(TFT\d*_[A-Za-z]+_?)", api)
+        p = m.group(1) if m else api[:12]
+        prefixes[p] += 1
+        if len(samples[p]) < 12:
+            samples[p].append([api, it.get("name"), bool(it.get("icon")), len(it.get("composition") or [])])
+    sets_top = en.get("sets")
+    diag = {"topKeys": sorted(en.keys()), "setData": sets,
+            "sets": {k: {"name": v.get("name"), "champions": len(v.get("champions") or []), "traits": len(v.get("traits") or [])}
+                     for k, v in (sets_top or {}).items()} if isinstance(sets_top, dict) else None,
+            "itemPrefixes": prefixes.most_common(60), "itemSamples": samples}
+    os.makedirs(os.path.join(ROOT, "debug"), exist_ok=True)
+    with open(os.path.join(ROOT, "debug", "cdragon_summary.json"), "w", encoding="utf-8") as f:
+        json.dump(diag, f, ensure_ascii=False, indent=1)
 
 
 def write(path, obj):
