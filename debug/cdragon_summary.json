@@ -6,9 +6,9 @@
  ],
  "setData": [
   {
-   "mutator": "TFTSet14",
-   "number": 14,
-   "name": "Set14",
+   "mutator": "TFTSet19",
+   "number": 19,
+   "name": "Set 19",
    "keys": [
     "augments",
     "champions",
@@ -20,21 +20,125 @@
    ],
    "champions": 94,
    "sampleChampions": [
-    "TFT_BlueGolem",
-    "TFT9_SLIME_Crab",
-    "TFT_TrainingDummy",
-    "TFT_Voidspawn",
-    "TFT_Krug",
-    "TFT_Murkwolf"
+    "DA_Elise19",
+    "DA_Gnar19",
+    "DA_Katarina19",
+    "DA_Kayn19",
+    "DA_Kennen19",
+    "DA_Kobuko19"
    ],
-   "traits": 26,
-   "augments": 358,
-   "items": 461
+   "traits": 50,
+   "augments": 354,
+   "items": 172
+  },
+  {
+   "mutator": "TFTSet18NPEGame1",
+   "number": 18,
+   "name": "TFTSet18NPEGame1",
+   "keys": [
+    "augments",
+    "champions",
+    "items",
+    "mutator",
+    "name",
+    "number",
+    "traits"
+   ],
+   "champions": 94,
+   "sampleChampions": [
+    "DA_Elise19",
+    "DA_Gnar19",
+    "DA_Katarina19",
+    "DA_Kayn19",
+    "DA_Kennen19",
+    "DA_Kobuko19"
+   ],
+   "traits": 50,
+   "augments": 354,
+   "items": 172
+  },
+  {
+   "mutator": "TFTSet18NPEGame2A",
+   "number": 18,
+   "name": "TFTSet18NPEGame2A",
+   "keys": [
+    "augments",
+    "champions",
+    "items",
+    "mutator",
+    "name",
+    "number",
+    "traits"
+   ],
+   "champions": 94,
+   "sampleChampions": [
+    "DA_Elise19",
+    "DA_Gnar19",
+    "DA_Katarina19",
+    "DA_Kayn19",
+    "DA_Kennen19",
+    "DA_Kobuko19"
+   ],
+   "traits": 50,
+   "augments": 6,
+   "items": 172
+  },
+  {
+   "mutator": "TFTSet18NPEGame3A",
+   "number": 18,
+   "name": "TFTSet18NPEGame3A",
+   "keys": [
+    "augments",
+    "champions",
+    "items",
+    "mutator",
+    "name",
+    "number",
+    "traits"
+   ],
+   "champions": 94,
+   "sampleChampions": [
+    "DA_Elise19",
+    "DA_Gnar19",
+    "DA_Katarina19",
+    "DA_Kayn19",
+    "DA_Kennen19",
+    "DA_Kobuko19"
+   ],
+   "traits": 50,
+   "augments": 6,
+   "items": 172
+  },
+  {
+   "mutator": "TFTSet18NPEGame4",
+   "number": 18,
+   "name": "TFTSet18NPEGame4",
+   "keys": [
+    "augments",
+    "champions",
+    "items",
+    "mutator",
+    "name",
+    "number",
+    "traits"
+   ],
+   "champions": 94,
+   "sampleChampions": [
+    "DA_Elise19",
+    "DA_Gnar19",
+    "DA_Katarina19",
+    "DA_Kayn19",
+    "DA_Kennen19",
+    "DA_Kobuko19"
+   ],
+   "traits": 50,
+   "augments": 0,
+   "items": 172
   },
   {
    "mutator": "TFTSet18",
    "number": 18,
-   "name": "Set10",
+   "name": "Set 18",
    "keys": [
     "augments",
     "champions",
@@ -44,122 +148,18 @@
     "number",
     "traits"
    ],
-   "champions": 91,
+   "champions": 96,
    "sampleChampions": [
-    "TFT_BlueGolem",
-    "TFT9_SLIME_Crab",
-    "TFT_TrainingDummy",
-    "TFT_Voidspawn",
-    "TFT_Krug",
-    "TFT_Murkwolf"
+    "DA_18_Akali_AD",
+    "DA_Cinderling18",
+    "DA_18_Kobuko",
+    "DA_18_Leona",
+    "DA_18_Rakan",
+    "DA_18_RekSai"
    ],
    "traits": 36,
-   "augments": 594,
-   "items": 776
-  },
-  {
-   "mutator": "TFTSet13",
-   "number": 13,
-   "name": "Set13",
-   "keys": [
-    "augments",
-    "champions",
-    "items",
-    "mutator",
-    "name",
-    "number",
-    "traits"
-   ],
-   "champions": 85,
-   "sampleChampions": [
-    "TFT_BlueGolem",
-    "TFT9_SLIME_Crab",
-    "TFT_TrainingDummy",
-    "TFT_Voidspawn",
-    "TFT_Krug",
-    "TFT_Murkwolf"
-   ],
-   "traits": 33,
-   "augments": 327,
-   "items": 357
-  },
-  {
-   "mutator": "TFTSet3",
-   "number": 3,
-   "name": "Galaxies",
-   "keys": [
-    "augments",
-    "champions",
-    "items",
-    "mutator",
-    "name",
-    "number",
-    "traits"
-   ],
-   "champions": 82,
-   "sampleChampions": [
-    "TFT_BlueGolem",
-    "TFT9_SLIME_Crab",
-    "TFT_TrainingDummy",
-    "TFT_Voidspawn",
-    "TFT_Krug",
-    "TFT_Murkwolf"
-   ],
-   "traits": 26,
-   "augments": 238,
-   "items": 278
-  },
-  {
-   "mutator": "TFTSet15",
-   "number": 15,
-   "name": "Set15",
-   "keys": [
-    "augments",
-    "champions",
-    "items",
-    "mutator",
-    "name",
-    "number",
-    "traits"
-   ],
-   "champions": 85,
-   "sampleChampions": [
-    "TFT5_EmblemArmoryKey",
-    "TFT_ArmoryKeyCompleted",
-    "TFT_ArmoryKeyComponent",
-    "TFT_ArmoryKeyOrnn",
-    "TFT_ArmoryKeySupport",
-    "TFT6_MercenaryChest"
-   ],
-   "traits": 173,
-   "augments": 331,
-   "items": 377
-  },
-  {
-   "mutator": "TFTSet7",
-   "number": 7,
-   "name": "Set7",
-   "keys": [
-    "augments",
-    "champions",
-    "items",
-    "mutator",
-    "name",
-    "number",
-    "traits"
-   ],
-   "champions": 86,
-   "sampleChampions": [
-    "TFT_BlueGolem",
-    "TFT9_SLIME_Crab",
-    "TFT_TrainingDummy",
-    "TFT_Voidspawn",
-    "TFT_Krug",
-    "TFT_Murkwolf"
-   ],
-   "traits": 29,
-   "augments": 202,
-   "items": 336
+   "augments": 209,
+   "items": 156
   },
   {
    "mutator": "TFTSet17",
@@ -186,110 +186,6 @@
    "traits": 44,
    "augments": 273,
    "items": 687
-  },
-  {
-   "mutator": "TFTSet7_Stage2",
-   "number": 7,
-   "name": "Set7",
-   "keys": [
-    "augments",
-    "champions",
-    "items",
-    "mutator",
-    "name",
-    "number",
-    "traits"
-   ],
-   "champions": 90,
-   "sampleChampions": [
-    "TFT_BlueGolem",
-    "TFT9_SLIME_Crab",
-    "TFT_TrainingDummy",
-    "TFT_Voidspawn",
-    "TFT_Krug",
-    "TFT_Murkwolf"
-   ],
-   "traits": 29,
-   "augments": 302,
-   "items": 352
-  },
-  {
-   "mutator": "TFTSet16_PVEMODE",
-   "number": 16,
-   "name": "Set16",
-   "keys": [
-    "augments",
-    "champions",
-    "items",
-    "mutator",
-    "name",
-    "number",
-    "traits"
-   ],
-   "champions": 130,
-   "sampleChampions": [
-    "TFT5_EmblemArmoryKey",
-    "TFT_ArmoryKeyCompleted",
-    "TFT_ArmoryKeyComponent",
-    "TFT_ArmoryKeyOrnn",
-    "TFT_ArmoryKeySupport",
-    "TFT6_MercenaryChest"
-   ],
-   "traits": 53,
-   "augments": 205,
-   "items": 444
-  },
-  {
-   "mutator": "TFTSetTutorial",
-   "number": 1,
-   "name": "TutorialV2",
-   "keys": [
-    "augments",
-    "champions",
-    "items",
-    "mutator",
-    "name",
-    "number",
-    "traits"
-   ],
-   "champions": 47,
-   "sampleChampions": [
-    "TFT_BlueGolem",
-    "TFT9_SLIME_Crab",
-    "TFT_TrainingDummy",
-    "TFT_Voidspawn",
-    "TFTTutorial_Zed",
-    "TFTTutorial_Ahri"
-   ],
-   "traits": 19,
-   "augments": 6,
-   "items": 3
-  },
-  {
-   "mutator": "TFTSet16",
-   "number": 16,
-   "name": "Set16",
-   "keys": [
-    "augments",
-    "champions",
-    "items",
-    "mutator",
-    "name",
-    "number",
-    "traits"
-   ],
-   "champions": 130,
-   "sampleChampions": [
-    "TFT5_EmblemArmoryKey",
-    "TFT_ArmoryKeyCompleted",
-    "TFT_ArmoryKeyComponent",
-    "TFT_ArmoryKeyOrnn",
-    "TFT_ArmoryKeySupport",
-    "TFT6_MercenaryChest"
-   ],
-   "traits": 53,
-   "augments": 275,
-   "items": 444
   },
   {
    "mutator": "TFTSet17_PVEMODE",
@@ -344,9 +240,9 @@
    "items": 772
   },
   {
-   "mutator": "TFTSet7_TURBO",
-   "number": 7,
-   "name": "Set7",
+   "mutator": "TFTSet17_PAIRS",
+   "number": 17,
+   "name": "Set17",
    "keys": [
     "augments",
     "champions",
@@ -356,18 +252,70 @@
     "number",
     "traits"
    ],
-   "champions": 86,
+   "champions": 88,
    "sampleChampions": [
     "TFT_BlueGolem",
     "TFT9_SLIME_Crab",
     "TFT_TrainingDummy",
-    "TFT_Voidspawn",
-    "TFT_Krug",
-    "TFT_Murkwolf"
+    "TFT5_EmblemArmoryKey",
+    "TFT_ArmoryKeyCompleted",
+    "TFT_ArmoryKeyComponent"
    ],
-   "traits": 29,
-   "augments": 185,
-   "items": 336
+   "traits": 44,
+   "augments": 273,
+   "items": 718
+  },
+  {
+   "mutator": "TFTSet16_PVEMODE",
+   "number": 16,
+   "name": "Set16",
+   "keys": [
+    "augments",
+    "champions",
+    "items",
+    "mutator",
+    "name",
+    "number",
+    "traits"
+   ],
+   "champions": 130,
+   "sampleChampions": [
+    "TFT5_EmblemArmoryKey",
+    "TFT_ArmoryKeyCompleted",
+    "TFT_ArmoryKeyComponent",
+    "TFT_ArmoryKeyOrnn",
+    "TFT_ArmoryKeySupport",
+    "TFT6_MercenaryChest"
+   ],
+   "traits": 53,
+   "augments": 205,
+   "items": 444
+  },
+  {
+   "mutator": "TFTSet16",
+   "number": 16,
+   "name": "Set16",
+   "keys": [
+    "augments",
+    "champions",
+    "items",
+    "mutator",
+    "name",
+    "number",
+    "traits"
+   ],
+   "champions": 130,
+   "sampleChampions": [
+    "TFT5_EmblemArmoryKey",
+    "TFT_ArmoryKeyCompleted",
+    "TFT_ArmoryKeyComponent",
+    "TFT_ArmoryKeyOrnn",
+    "TFT_ArmoryKeySupport",
+    "TFT6_MercenaryChest"
+   ],
+   "traits": 53,
+   "augments": 275,
+   "items": 444
   },
   {
    "mutator": "TFTSetEventER",
@@ -396,84 +344,6 @@
    "items": 477
   },
   {
-   "mutator": "TFTSet15_PVEMODE",
-   "number": 15,
-   "name": "Set15",
-   "keys": [
-    "augments",
-    "champions",
-    "items",
-    "mutator",
-    "name",
-    "number",
-    "traits"
-   ],
-   "champions": 85,
-   "sampleChampions": [
-    "TFT5_EmblemArmoryKey",
-    "TFT_ArmoryKeyCompleted",
-    "TFT_ArmoryKeyComponent",
-    "TFT_ArmoryKeyOrnn",
-    "TFT_ArmoryKeySupport",
-    "TFT6_MercenaryChest"
-   ],
-   "traits": 173,
-   "augments": 189,
-   "items": 367
-  },
-  {
-   "mutator": "TFTSet13_PVEMODE",
-   "number": 13,
-   "name": "Set13",
-   "keys": [
-    "augments",
-    "champions",
-    "items",
-    "mutator",
-    "name",
-    "number",
-    "traits"
-   ],
-   "champions": 88,
-   "sampleChampions": [
-    "TFT_BlueGolem",
-    "TFT9_SLIME_Crab",
-    "TFT_TrainingDummy",
-    "TFT_Voidspawn",
-    "TFT_Krug",
-    "TFT_Murkwolf"
-   ],
-   "traits": 38,
-   "augments": 92,
-   "items": 356
-  },
-  {
-   "mutator": "TFTSet17_PAIRS",
-   "number": 17,
-   "name": "Set17",
-   "keys": [
-    "augments",
-    "champions",
-    "items",
-    "mutator",
-    "name",
-    "number",
-    "traits"
-   ],
-   "champions": 88,
-   "sampleChampions": [
-    "TFT_BlueGolem",
-    "TFT9_SLIME_Crab",
-    "TFT_TrainingDummy",
-    "TFT5_EmblemArmoryKey",
-    "TFT_ArmoryKeyCompleted",
-    "TFT_ArmoryKeyComponent"
-   ],
-   "traits": 44,
-   "augments": 273,
-   "items": 718
-  },
-  {
    "mutator": "TFTSetEventCT",
    "number": 16,
    "name": "Set16",
@@ -500,9 +370,9 @@
    "items": 452
   },
   {
-   "mutator": "TFTSet13_Evolved",
-   "number": 13,
-   "name": "Set13",
+   "mutator": "TFTSet16_CarouselOfChaos",
+   "number": 16,
+   "name": "Set16",
    "keys": [
     "augments",
     "champions",
@@ -512,23 +382,23 @@
     "number",
     "traits"
    ],
-   "champions": 88,
+   "champions": 130,
    "sampleChampions": [
-    "TFT_BlueGolem",
-    "TFT9_SLIME_Crab",
-    "TFT_TrainingDummy",
-    "TFT_Voidspawn",
-    "TFT_Krug",
-    "TFT_Murkwolf"
+    "TFT5_EmblemArmoryKey",
+    "TFT_ArmoryKeyCompleted",
+    "TFT_ArmoryKeyComponent",
+    "TFT_ArmoryKeyOrnn",
+    "TFT_ArmoryKeySupport",
+    "TFT6_MercenaryChest"
    ],
-   "traits": 38,
-   "augments": 331,
-   "items": 357
+   "traits": 200,
+   "augments": 273,
+   "items": 450
   },
   {
-   "mutator": "TFTSet13_Evolved_MacaoMode",
-   "number": 13,
-   "name": "Set13",
+   "mutator": "TFTSet16_PAIRS",
+   "number": 16,
+   "name": "Set16",
    "keys": [
     "augments",
     "champions",
@@ -538,7 +408,137 @@
     "number",
     "traits"
    ],
-   "champions": 89,
+   "champions": 130,
+   "sampleChampions": [
+    "TFT5_EmblemArmoryKey",
+    "TFT_ArmoryKeyCompleted",
+    "TFT_ArmoryKeyComponent",
+    "TFT_ArmoryKeyOrnn",
+    "TFT_ArmoryKeySupport",
+    "TFT6_MercenaryChest"
+   ],
+   "traits": 53,
+   "augments": 266,
+   "items": 477
+  },
+  {
+   "mutator": "TFTSet15",
+   "number": 15,
+   "name": "Set15",
+   "keys": [
+    "augments",
+    "champions",
+    "items",
+    "mutator",
+    "name",
+    "number",
+    "traits"
+   ],
+   "champions": 85,
+   "sampleChampions": [
+    "TFT5_EmblemArmoryKey",
+    "TFT_ArmoryKeyCompleted",
+    "TFT_ArmoryKeyComponent",
+    "TFT_ArmoryKeyOrnn",
+    "TFT_ArmoryKeySupport",
+    "TFT6_MercenaryChest"
+   ],
+   "traits": 173,
+   "augments": 331,
+   "items": 377
+  },
+  {
+   "mutator": "TFTSet15_PVEMODE",
+   "number": 15,
+   "name": "Set15",
+   "keys": [
+    "augments",
+    "champions",
+    "items",
+    "mutator",
+    "name",
+    "number",
+    "traits"
+   ],
+   "champions": 85,
+   "sampleChampions": [
+    "TFT5_EmblemArmoryKey",
+    "TFT_ArmoryKeyCompleted",
+    "TFT_ArmoryKeyComponent",
+    "TFT_ArmoryKeyOrnn",
+    "TFT_ArmoryKeySupport",
+    "TFT6_MercenaryChest"
+   ],
+   "traits": 173,
+   "augments": 189,
+   "items": 367
+  },
+  {
+   "mutator": "TFTSet15_PAIRS",
+   "number": 15,
+   "name": "Set15",
+   "keys": [
+    "augments",
+    "champions",
+    "items",
+    "mutator",
+    "name",
+    "number",
+    "traits"
+   ],
+   "champions": 85,
+   "sampleChampions": [
+    "TFT5_EmblemArmoryKey",
+    "TFT_ArmoryKeyCompleted",
+    "TFT_ArmoryKeyComponent",
+    "TFT_ArmoryKeyOrnn",
+    "TFT_ArmoryKeySupport",
+    "TFT6_MercenaryChest"
+   ],
+   "traits": 173,
+   "augments": 334,
+   "items": 407
+  },
+  {
+   "mutator": "TFTSet7_Stage2_CT",
+   "number": 15,
+   "name": "Set15",
+   "keys": [
+    "augments",
+    "champions",
+    "items",
+    "mutator",
+    "name",
+    "number",
+    "traits"
+   ],
+   "champions": 86,
+   "sampleChampions": [
+    "TFT5_EmblemArmoryKey",
+    "TFT_ArmoryKeyCompleted",
+    "TFT_ArmoryKeyComponent",
+    "TFT_ArmoryKeyOrnn",
+    "TFT_ArmoryKeySupport",
+    "TFT6_MercenaryChest"
+   ],
+   "traits": 173,
+   "augments": 313,
+   "items": 386
+  },
+  {
+   "mutator": "TFTSet14",
+   "number": 14,
+   "name": "Set14",
+   "keys": [
+    "augments",
+    "champions",
+    "items",
+    "mutator",
+    "name",
+    "number",
+    "traits"
+   ],
+   "champions": 94,
    "sampleChampions": [
     "TFT_BlueGolem",
     "TFT9_SLIME_Crab",
@@ -547,9 +547,9 @@
     "TFT_Krug",
     "TFT_Murkwolf"
    ],
-   "traits": 38,
-   "augments": 331,
-   "items": 358
+   "traits": 26,
+   "augments": 358,
+   "items": 461
   },
   {
    "mutator": "TFTSet14_PVEMODE",
@@ -604,9 +604,9 @@
    "items": 461
   },
   {
-   "mutator": "TFTSet16_CarouselOfChaos",
-   "number": 16,
-   "name": "Set16",
+   "mutator": "TFTSet14_PAIRS",
+   "number": 14,
+   "name": "Set14",
    "keys": [
     "augments",
     "champions",
@@ -616,33 +616,7 @@
     "number",
     "traits"
    ],
-   "champions": 130,
-   "sampleChampions": [
-    "TFT5_EmblemArmoryKey",
-    "TFT_ArmoryKeyCompleted",
-    "TFT_ArmoryKeyComponent",
-    "TFT_ArmoryKeyOrnn",
-    "TFT_ArmoryKeySupport",
-    "TFT6_MercenaryChest"
-   ],
-   "traits": 200,
-   "augments": 273,
-   "items": 450
-  },
-  {
-   "mutator": "TFTSet7_Stage2_PAIRS",
-   "number": 7,
-   "name": "Set7",
-   "keys": [
-    "augments",
-    "champions",
-    "items",
-    "mutator",
-    "name",
-    "number",
-    "traits"
-   ],
-   "champions": 90,
+   "champions": 94,
    "sampleChampions": [
     "TFT_BlueGolem",
     "TFT9_SLIME_Crab",
@@ -651,14 +625,14 @@
     "TFT_Krug",
     "TFT_Murkwolf"
    ],
-   "traits": 29,
-   "augments": 306,
-   "items": 402
+   "traits": 26,
+   "augments": 353,
+   "items": 491
   },
   {
-   "mutator": "TFTSet16_PAIRS",
-   "number": 16,
-   "name": "Set16",
+   "mutator": "TFTSet13",
+   "number": 13,
+   "name": "Set13",
    "keys": [
     "augments",
     "champions",
@@ -668,33 +642,7 @@
     "number",
     "traits"
    ],
-   "champions": 130,
-   "sampleChampions": [
-    "TFT5_EmblemArmoryKey",
-    "TFT_ArmoryKeyCompleted",
-    "TFT_ArmoryKeyComponent",
-    "TFT_ArmoryKeyOrnn",
-    "TFT_ArmoryKeySupport",
-    "TFT6_MercenaryChest"
-   ],
-   "traits": 53,
-   "augments": 266,
-   "items": 477
-  },
-  {
-   "mutator": "TFTSet7_PAIRS",
-   "number": 7,
-   "name": "Set7",
-   "keys": [
-    "augments",
-    "champions",
-    "items",
-    "mutator",
-    "name",
-    "number",
-    "traits"
-   ],
-   "champions": 86,
+   "champions": 85,
    "sampleChampions": [
     "TFT_BlueGolem",
     "TFT9_SLIME_Crab",
@@ -703,9 +651,87 @@
     "TFT_Krug",
     "TFT_Murkwolf"
    ],
-   "traits": 29,
-   "augments": 202,
-   "items": 378
+   "traits": 33,
+   "augments": 327,
+   "items": 357
+  },
+  {
+   "mutator": "TFTSet13_PVEMODE",
+   "number": 13,
+   "name": "Set13",
+   "keys": [
+    "augments",
+    "champions",
+    "items",
+    "mutator",
+    "name",
+    "number",
+    "traits"
+   ],
+   "champions": 88,
+   "sampleChampions": [
+    "TFT_BlueGolem",
+    "TFT9_SLIME_Crab",
+    "TFT_TrainingDummy",
+    "TFT_Voidspawn",
+    "TFT_Krug",
+    "TFT_Murkwolf"
+   ],
+   "traits": 38,
+   "augments": 92,
+   "items": 356
+  },
+  {
+   "mutator": "TFTSet13_Evolved",
+   "number": 13,
+   "name": "Set13",
+   "keys": [
+    "augments",
+    "champions",
+    "items",
+    "mutator",
+    "name",
+    "number",
+    "traits"
+   ],
+   "champions": 88,
+   "sampleChampions": [
+    "TFT_BlueGolem",
+    "TFT9_SLIME_Crab",
+    "TFT_TrainingDummy",
+    "TFT_Voidspawn",
+    "TFT_Krug",
+    "TFT_Murkwolf"
+   ],
+   "traits": 38,
+   "augments": 331,
+   "items": 357
+  },
+  {
+   "mutator": "TFTSet13_Evolved_MacaoMode",
+   "number": 13,
+   "name": "Set13",
+   "keys": [
+    "augments",
+    "champions",
+    "items",
+    "mutator",
+    "name",
+    "number",
+    "traits"
+   ],
+   "champions": 89,
+   "sampleChampions": [
+    "TFT_BlueGolem",
+    "TFT9_SLIME_Crab",
+    "TFT_TrainingDummy",
+    "TFT_Voidspawn",
+    "TFT_Krug",
+    "TFT_Murkwolf"
+   ],
+   "traits": 38,
+   "augments": 331,
+   "items": 358
   },
   {
    "mutator": "TFTSet13_TURBO",
@@ -732,58 +758,6 @@
    "traits": 33,
    "augments": 327,
    "items": 357
-  },
-  {
-   "mutator": "TFTSet7_Stage2_TURBO",
-   "number": 7,
-   "name": "Set7",
-   "keys": [
-    "augments",
-    "champions",
-    "items",
-    "mutator",
-    "name",
-    "number",
-    "traits"
-   ],
-   "champions": 90,
-   "sampleChampions": [
-    "TFT_BlueGolem",
-    "TFT9_SLIME_Crab",
-    "TFT_TrainingDummy",
-    "TFT_Voidspawn",
-    "TFT_Krug",
-    "TFT_Murkwolf"
-   ],
-   "traits": 29,
-   "augments": 302,
-   "items": 352
-  },
-  {
-   "mutator": "TFTSet15_PAIRS",
-   "number": 15,
-   "name": "Set15",
-   "keys": [
-    "augments",
-    "champions",
-    "items",
-    "mutator",
-    "name",
-    "number",
-    "traits"
-   ],
-   "champions": 85,
-   "sampleChampions": [
-    "TFT5_EmblemArmoryKey",
-    "TFT_ArmoryKeyCompleted",
-    "TFT_ArmoryKeyComponent",
-    "TFT_ArmoryKeyOrnn",
-    "TFT_ArmoryKeySupport",
-    "TFT6_MercenaryChest"
-   ],
-   "traits": 173,
-   "augments": 334,
-   "items": 407
   },
   {
    "mutator": "TFTSet13_Evolved_PAIRS",
@@ -838,58 +812,6 @@
    "items": 390
   },
   {
-   "mutator": "TFTSet14_PAIRS",
-   "number": 14,
-   "name": "Set14",
-   "keys": [
-    "augments",
-    "champions",
-    "items",
-    "mutator",
-    "name",
-    "number",
-    "traits"
-   ],
-   "champions": 94,
-   "sampleChampions": [
-    "TFT_BlueGolem",
-    "TFT9_SLIME_Crab",
-    "TFT_TrainingDummy",
-    "TFT_Voidspawn",
-    "TFT_Krug",
-    "TFT_Murkwolf"
-   ],
-   "traits": 26,
-   "augments": 353,
-   "items": 491
-  },
-  {
-   "mutator": "TFTSet7_Stage2_CT",
-   "number": 15,
-   "name": "Set15",
-   "keys": [
-    "augments",
-    "champions",
-    "items",
-    "mutator",
-    "name",
-    "number",
-    "traits"
-   ],
-   "champions": 86,
-   "sampleChampions": [
-    "TFT5_EmblemArmoryKey",
-    "TFT_ArmoryKeyCompleted",
-    "TFT_ArmoryKeyComponent",
-    "TFT_ArmoryKeyOrnn",
-    "TFT_ArmoryKeySupport",
-    "TFT6_MercenaryChest"
-   ],
-   "traits": 173,
-   "augments": 313,
-   "items": 386
-  },
-  {
    "mutator": "TFTSet13_Evolved_TURBO",
    "number": 13,
    "name": "Set13",
@@ -914,6 +836,214 @@
    "traits": 38,
    "augments": 327,
    "items": 357
+  },
+  {
+   "mutator": "TFTSet7",
+   "number": 7,
+   "name": "Set7",
+   "keys": [
+    "augments",
+    "champions",
+    "items",
+    "mutator",
+    "name",
+    "number",
+    "traits"
+   ],
+   "champions": 86,
+   "sampleChampions": [
+    "TFT_BlueGolem",
+    "TFT9_SLIME_Crab",
+    "TFT_TrainingDummy",
+    "TFT_Voidspawn",
+    "TFT_Krug",
+    "TFT_Murkwolf"
+   ],
+   "traits": 29,
+   "augments": 202,
+   "items": 336
+  },
+  {
+   "mutator": "TFTSet7_Stage2",
+   "number": 7,
+   "name": "Set7",
+   "keys": [
+    "augments",
+    "champions",
+    "items",
+    "mutator",
+    "name",
+    "number",
+    "traits"
+   ],
+   "champions": 90,
+   "sampleChampions": [
+    "TFT_BlueGolem",
+    "TFT9_SLIME_Crab",
+    "TFT_TrainingDummy",
+    "TFT_Voidspawn",
+    "TFT_Krug",
+    "TFT_Murkwolf"
+   ],
+   "traits": 29,
+   "augments": 302,
+   "items": 352
+  },
+  {
+   "mutator": "TFTSet7_TURBO",
+   "number": 7,
+   "name": "Set7",
+   "keys": [
+    "augments",
+    "champions",
+    "items",
+    "mutator",
+    "name",
+    "number",
+    "traits"
+   ],
+   "champions": 86,
+   "sampleChampions": [
+    "TFT_BlueGolem",
+    "TFT9_SLIME_Crab",
+    "TFT_TrainingDummy",
+    "TFT_Voidspawn",
+    "TFT_Krug",
+    "TFT_Murkwolf"
+   ],
+   "traits": 29,
+   "augments": 185,
+   "items": 336
+  },
+  {
+   "mutator": "TFTSet7_Stage2_PAIRS",
+   "number": 7,
+   "name": "Set7",
+   "keys": [
+    "augments",
+    "champions",
+    "items",
+    "mutator",
+    "name",
+    "number",
+    "traits"
+   ],
+   "champions": 90,
+   "sampleChampions": [
+    "TFT_BlueGolem",
+    "TFT9_SLIME_Crab",
+    "TFT_TrainingDummy",
+    "TFT_Voidspawn",
+    "TFT_Krug",
+    "TFT_Murkwolf"
+   ],
+   "traits": 29,
+   "augments": 306,
+   "items": 402
+  },
+  {
+   "mutator": "TFTSet7_PAIRS",
+   "number": 7,
+   "name": "Set7",
+   "keys": [
+    "augments",
+    "champions",
+    "items",
+    "mutator",
+    "name",
+    "number",
+    "traits"
+   ],
+   "champions": 86,
+   "sampleChampions": [
+    "TFT_BlueGolem",
+    "TFT9_SLIME_Crab",
+    "TFT_TrainingDummy",
+    "TFT_Voidspawn",
+    "TFT_Krug",
+    "TFT_Murkwolf"
+   ],
+   "traits": 29,
+   "augments": 202,
+   "items": 378
+  },
+  {
+   "mutator": "TFTSet7_Stage2_TURBO",
+   "number": 7,
+   "name": "Set7",
+   "keys": [
+    "augments",
+    "champions",
+    "items",
+    "mutator",
+    "name",
+    "number",
+    "traits"
+   ],
+   "champions": 90,
+   "sampleChampions": [
+    "TFT_BlueGolem",
+    "TFT9_SLIME_Crab",
+    "TFT_TrainingDummy",
+    "TFT_Voidspawn",
+    "TFT_Krug",
+    "TFT_Murkwolf"
+   ],
+   "traits": 29,
+   "augments": 302,
+   "items": 352
+  },
+  {
+   "mutator": "TFTSet3",
+   "number": 3,
+   "name": "Galaxies",
+   "keys": [
+    "augments",
+    "champions",
+    "items",
+    "mutator",
+    "name",
+    "number",
+    "traits"
+   ],
+   "champions": 82,
+   "sampleChampions": [
+    "TFT_BlueGolem",
+    "TFT9_SLIME_Crab",
+    "TFT_TrainingDummy",
+    "TFT_Voidspawn",
+    "TFT_Krug",
+    "TFT_Murkwolf"
+   ],
+   "traits": 26,
+   "augments": 238,
+   "items": 278
+  },
+  {
+   "mutator": "TFTSetTutorial",
+   "number": 1,
+   "name": "TutorialV2",
+   "keys": [
+    "augments",
+    "champions",
+    "items",
+    "mutator",
+    "name",
+    "number",
+    "traits"
+   ],
+   "champions": 47,
+   "sampleChampions": [
+    "TFT_BlueGolem",
+    "TFT9_SLIME_Crab",
+    "TFT_TrainingDummy",
+    "TFT_Voidspawn",
+    "TFTTutorial_Zed",
+    "TFTTutorial_Ahri"
+   ],
+   "traits": 19,
+   "augments": 6,
+   "items": 3
   }
  ],
  "sets": {
@@ -958,9 +1088,14 @@
    "traits": 44
   },
   "18": {
-   "name": "Set10",
-   "champions": 91,
+   "name": "Set 18",
+   "champions": 96,
    "traits": 36
+  },
+  "19": {
+   "name": "Set 19",
+   "champions": 94,
+   "traits": 50
   }
  },
  "itemPrefixes": [
@@ -1089,12 +1224,12 @@
    32
   ],
   [
-   "TFT10_Augment_",
-   30
+   "DA_Artifact_",
+   31
   ],
   [
-   "DA_Artifact_",
-   29
+   "TFT10_Augment_",
+   30
   ],
   [
    "TFT17_AnimaSquadItem_",
@@ -1131,6 +1266,10 @@
   [
    "TFT15_HiddenTech_",
    19
+  ],
+  [
+   "DA_IonicSpar",
+   18
   ],
   [
    "TFT13_ChampionItem_",
@@ -1199,13 +1338,4009 @@
   [
    "TFT17_FavoredCause_",
    9
-  ],
-  [
-   "TFT17_FavoredEffect_",
-   9
   ]
  ],
  "itemSamples": {
+  "DA_Component": [
+   [
+    "DA_Component_BFSword",
+    "B.F. Sword",
+    true,
+    0
+   ],
+   [
+    "DA_Component_NeedlesslyLargeRod",
+    "Needlessly Large Rod",
+    true,
+    0
+   ],
+   [
+    "DA_Component_NegatronCloak",
+    "Negatron Cloak",
+    true,
+    0
+   ],
+   [
+    "DA_Component_GiantsBelt",
+    "Giant's Belt",
+    true,
+    0
+   ],
+   [
+    "DA_Component_TearOfTheGoddess",
+    "Tear Of The Goddess",
+    true,
+    0
+   ],
+   [
+    "DA_Component_RecurveBow",
+    "Recurve Bow",
+    true,
+    0
+   ],
+   [
+    "DA_Component_SparringGloves",
+    "Sparring Gloves",
+    true,
+    0
+   ],
+   [
+    "DA_Component_ChainVest",
+    "Chain Vest",
+    true,
+    0
+   ],
+   [
+    "DA_Component_Spatula",
+    "Spatula",
+    true,
+    0
+   ],
+   [
+    "DA_Component_FryingPan",
+    "Frying Pan",
+    true,
+    0
+   ],
+   [
+    "DA_ComponentQuest",
+    "Component Quest",
+    true,
+    0
+   ],
+   [
+    "DA_ComponentBuffet",
+    "Component Buffet",
+    true,
+    0
+   ]
+  ],
+  "DA_RabadonsD": [
+   [
+    "DA_RabadonsDeathcap",
+    "Rabadon's Deathcap",
+    true,
+    2
+   ],
+   [
+    "DA_RabadonsDeathcap_Radiant",
+    "Radiant Rabadon's Deathcap",
+    true,
+    0
+   ]
+  ],
+  "DA_Archangel": [
+   [
+    "DA_ArchangelsStaff",
+    "Archangel's Staff",
+    true,
+    2
+   ],
+   [
+    "DA_ArchangelsStaffRadiant",
+    "Radiant Archangel's Staff",
+    true,
+    0
+   ]
+  ],
+  "DA_WarmogsAr": [
+   [
+    "DA_WarmogsArmor",
+    "Warmog's Armor",
+    true,
+    2
+   ],
+   [
+    "DA_WarmogsArmorRadiant",
+    "Radiant Warmog's Armor",
+    true,
+    0
+   ]
+  ],
+  "DA_Consumabl": [
+   [
+    "DA_Consumable_ItemRemover",
+    "Item Remover",
+    true,
+    0
+   ],
+   [
+    "DA_Consumable_GoldenItemRemover",
+    "Golden Item Remover",
+    true,
+    0
+   ],
+   [
+    "DA_Consumable_ChampionDuplicator",
+    "Champion Duplicator",
+    true,
+    0
+   ],
+   [
+    "DA_Consumable_LesserChampionDuplicator",
+    "Lesser Champion Duplicator",
+    true,
+    0
+   ]
+  ],
+  "DA_DragonsCl": [
+   [
+    "DA_DragonsClawRadiant",
+    "Radiant Dragon's Claw",
+    true,
+    0
+   ],
+   [
+    "DA_DragonsClaw",
+    "Dragon's Claw",
+    true,
+    2
+   ]
+  ],
+  "DA_Tactician": [
+   [
+    "DA_TacticiansCrown",
+    "Tacticians Crown",
+    true,
+    2
+   ],
+   [
+    "DA_TacticiansShield",
+    "Tacticians Shield",
+    true,
+    2
+   ],
+   [
+    "DA_TacticiansCape",
+    "Tactician's Cape",
+    true,
+    2
+   ],
+   [
+    "DA_TacticiansKitchen",
+    "Tactician's Kitchen",
+    true,
+    0
+   ]
+  ],
+  "DA_TitansRes": [
+   [
+    "DA_TitansResolve",
+    "Titan's Resolve",
+    true,
+    2
+   ],
+   [
+    "DA_TitansResolve_Radiant",
+    "Radiant Titan's Resolve",
+    true,
+    0
+   ]
+  ],
+  "DA_Bloodthir": [
+   [
+    "DA_Bloodthirster",
+    "Bloodthirster",
+    true,
+    2
+   ],
+   [
+    "DA_BloodthirsterRadiant",
+    "Radiant Bloodthirster",
+    true,
+    0
+   ]
+  ],
+  "DA_Artifact_": [
+   [
+    "DA_Artifact_DeathsDefiance",
+    "Death's Defiance",
+    true,
+    0
+   ],
+   [
+    "DA_Artifact_Mittens",
+    "Mittens",
+    true,
+    0
+   ],
+   [
+    "DA_Artifact_RapidFireCannon",
+    "Rapid Firecannon",
+    true,
+    0
+   ],
+   [
+    "DA_Artifact_InfinityForce",
+    "Infinity Force",
+    true,
+    0
+   ],
+   [
+    "DA_Artifact_MogulsMail",
+    "Mogul's Mail",
+    true,
+    0
+   ],
+   [
+    "DA_Artifact_GoldCollector",
+    "Gold Collector",
+    true,
+    0
+   ],
+   [
+    "DA_Artifact_GamblersBlade",
+    "Gambler's Blade",
+    true,
+    0
+   ],
+   [
+    "DA_Artifact_HorizonFocus",
+    "Horizon Focus",
+    true,
+    0
+   ],
+   [
+    "DA_Artifact_LichBane",
+    "Lich Bane",
+    true,
+    0
+   ],
+   [
+    "DA_Artifact_TheIndomitable",
+    "The Indomitable",
+    true,
+    0
+   ],
+   [
+    "DA_Artifact_Dawncore",
+    "Dawncore",
+    true,
+    0
+   ],
+   [
+    "DA_Artifact_NavoriFlickerblade",
+    "Flickerblades",
+    true,
+    0
+   ]
+  ],
+  "DA_SpearOfSh": [
+   [
+    "DA_SpearOfShojin",
+    "Spear of Shojin",
+    true,
+    2
+   ],
+   [
+    "DA_SpearOfShojinRadiant",
+    "Radiant Spear of Shojin",
+    true,
+    0
+   ]
+  ],
+  "DA_SteraksGa": [
+   [
+    "DA_SteraksGage",
+    "Sterak's Gage",
+    true,
+    2
+   ],
+   [
+    "DA_SteraksGageRadiant",
+    "Radiant Sterak's Gage",
+    true,
+    0
+   ]
+  ],
+  "DA_Morellono": [
+   [
+    "DA_Morellonomicon",
+    "Morellonomicon",
+    true,
+    2
+   ],
+   [
+    "DA_MorellonomiconRadiant",
+    "Radiant Morellonomicon",
+    true,
+    0
+   ]
+  ],
+  "DA_Steadfast": [
+   [
+    "DA_SteadfastHeart",
+    "Steadfast Heart",
+    true,
+    2
+   ],
+   [
+    "DA_SteadfastHeartRadiant",
+    "Radiant Steadfast Heart",
+    true,
+    0
+   ]
+  ],
+  "DA_SpiritVis": [
+   [
+    "DA_SpiritVisage",
+    "Spirit Visage",
+    true,
+    2
+   ],
+   [
+    "DA_SpiritVisage_Radiant",
+    "Radiant Spirit Visage",
+    true,
+    0
+   ]
+  ],
+  "DA_LastWhisp": [
+   [
+    "DA_LastWhisper",
+    "Last Whisper",
+    true,
+    2
+   ],
+   [
+    "DA_LastWhisperRadiant",
+    "Radiant Last Whisper",
+    true,
+    0
+   ]
+  ],
+  "DA_GuinsoosR": [
+   [
+    "DA_GuinsoosRageblade",
+    "Guinsoo's Rageblade",
+    true,
+    2
+   ],
+   [
+    "DA_GuinsoosRagebladeRadiant",
+    "Radiant Guinsoo's Rageblade",
+    true,
+    0
+   ]
+  ],
+  "DA_Crownguar": [
+   [
+    "DA_Crownguard",
+    "Crownguard",
+    true,
+    2
+   ],
+   [
+    "DA_CrownguardRadiant",
+    "Radiant Crownguard",
+    true,
+    0
+   ]
+  ],
+  "DA_HandOfJus": [
+   [
+    "DA_HandOfJustice",
+    "Hand Of Justice",
+    true,
+    2
+   ],
+   [
+    "DA_HandOfJusticeRadiant",
+    "Radiant Hand of Justice",
+    true,
+    0
+   ]
+  ],
+  "DA_HextechGu": [
+   [
+    "DA_HextechGunblade",
+    "Hextech Gunblade",
+    true,
+    2
+   ],
+   [
+    "DA_HextechGunbladeRadiant",
+    "Radiant Hextech Gunblade",
+    true,
+    0
+   ]
+  ],
+  "DA_InfinityE": [
+   [
+    "DA_InfinityEdge",
+    "Infinity Edge",
+    true,
+    2
+   ],
+   [
+    "DA_InfinityEdgeRadiant",
+    "Radiant Infinity Edge",
+    true,
+    0
+   ]
+  ],
+  "DA_JeweledGa": [
+   [
+    "DA_JeweledGauntlet",
+    "Jeweled Gauntlet",
+    true,
+    2
+   ],
+   [
+    "DA_JeweledGauntletRadiant",
+    "Radiant Jeweled Gauntlet",
+    true,
+    0
+   ]
+  ],
+  "DA_Deathblad": [
+   [
+    "DA_Deathblade",
+    "Deathblade",
+    true,
+    2
+   ],
+   [
+    "DA_DeathbladeRadiant",
+    "Radiant Deathblade",
+    true,
+    0
+   ]
+  ],
+  "DA_VoidStaff": [
+   [
+    "DA_VoidStaff",
+    "Void Staff",
+    true,
+    2
+   ],
+   [
+    "DA_VoidStaffRadiant",
+    "Radiant Void Staff",
+    true,
+    0
+   ]
+  ],
+  "DA_BlueBuff": [
+   [
+    "DA_BlueBuff",
+    "Blue Buff",
+    true,
+    2
+   ]
+  ],
+  "DA_BlueBuffR": [
+   [
+    "DA_BlueBuffRadiant",
+    "Radiant Blue Buff",
+    true,
+    0
+   ]
+  ],
+  "DA_Protector": [
+   [
+    "DA_ProtectorsVow",
+    "Protector's Vow",
+    true,
+    2
+   ],
+   [
+    "DA_ProtectorsVowRadiant",
+    "Radiant Protector's Vow",
+    true,
+    0
+   ]
+  ],
+  "DA_BrambleVe": [
+   [
+    "DA_BrambleVest",
+    "Bramble Vest",
+    true,
+    2
+   ],
+   [
+    "DA_BrambleVestRadiant",
+    "Radiant Bramble Vest",
+    true,
+    0
+   ]
+  ],
+  "DA_KrakensFu": [
+   [
+    "DA_KrakensFury",
+    "Kraken's Fury",
+    true,
+    2
+   ],
+   [
+    "DA_KrakensFury_Radiant",
+    "Radiant Kraken's Fury",
+    true,
+    0
+   ]
+  ],
+  "DA_SunfireCa": [
+   [
+    "DA_SunfireCape",
+    "Sunfire Cape",
+    true,
+    2
+   ],
+   [
+    "DA_SunfireCape_Radiant",
+    "Radiant Sunfire Cape",
+    true,
+    0
+   ]
+  ],
+  "DA_Quicksilv": [
+   [
+    "DA_Quicksilver",
+    "Quicksilver",
+    true,
+    2
+   ],
+   [
+    "DA_QuicksilverRadiant",
+    "Radiant Quicksilver",
+    true,
+    0
+   ]
+  ],
+  "DA_IonicSpar": [
+   [
+    "DA_IonicSpark",
+    "Ionic Spark",
+    true,
+    2
+   ],
+   [
+    "DA_IonicSparkRadiant",
+    "Radiant Ionic Spark",
+    true,
+    0
+   ],
+   [
+    "DA_IonicSpark19_SmallCritConsumable",
+    "Lucky Charm",
+    true,
+    0
+   ],
+   [
+    "DA_IonicSpark19_LargeCritConsumable",
+    "Large Purritos Bag",
+    true,
+    0
+   ],
+   [
+    "DA_IonicSpark19_SmallAPConsumable",
+    "Passion Charm",
+    true,
+    0
+   ],
+   [
+    "DA_IonicSpark19_LargeAPConsumable",
+    "Large Hex Mix",
+    true,
+    0
+   ],
+   [
+    "DA_IonicSpark19_SmallASConsumable",
+    "Energetic Charm",
+    true,
+    0
+   ],
+   [
+    "DA_IonicSpark19_LargeASConsumable",
+    "Large Shark Chips",
+    true,
+    0
+   ],
+   [
+    "DA_IonicSpark19_SmallHPConsumable",
+    "Joyous Charm",
+    true,
+    0
+   ],
+   [
+    "DA_IonicSpark19_LargeHPConsumable",
+    "Large SHREDDED Celery",
+    true,
+    0
+   ],
+   [
+    "DA_IonicSpark19_LesserEncore",
+    "Small Encore",
+    true,
+    0
+   ],
+   [
+    "DA_IonicSpark19_GreaterEncore",
+    "Encore",
+    true,
+    0
+   ]
+  ],
+  "DA_Evenshrou": [
+   [
+    "DA_Evenshroud",
+    "Evenshroud",
+    true,
+    2
+   ],
+   [
+    "DA_EvenshroudRadiant",
+    "Radiant Evenshroud",
+    true,
+    0
+   ]
+  ],
+  "DA_GargoyleS": [
+   [
+    "DA_GargoyleStoneplate",
+    "Gargoyle Stoneplate",
+    true,
+    2
+   ],
+   [
+    "DA_GargoyleStoneplate_Radiant",
+    "Radiant Gargoyle Stoneplate",
+    true,
+    0
+   ]
+  ],
+  "DA_ThiefsGlo": [
+   [
+    "DA_ThiefsGloves",
+    "Thief's Gloves",
+    true,
+    2
+   ],
+   [
+    "DA_ThiefsGlovesRadiant",
+    "Radiant Thief's Gloves",
+    true,
+    0
+   ]
+  ],
+  "DA_AdaptiveH": [
+   [
+    "DA_AdaptiveHelm",
+    "Adaptive Helm",
+    true,
+    2
+   ],
+   [
+    "DA_AdaptiveHelm_Radiant",
+    "Radiant Adaptive Helm",
+    true,
+    0
+   ]
+  ],
+  "DA_EdgeOfNig": [
+   [
+    "DA_EdgeOfNight",
+    "Edge of Night",
+    true,
+    2
+   ],
+   [
+    "DA_EdgeOfNightRadiant",
+    "Radiant Edge of Night",
+    true,
+    0
+   ]
+  ],
+  "DA_GiantSlay": [
+   [
+    "DA_GiantSlayer",
+    "Giant Slayer",
+    true,
+    2
+   ],
+   [
+    "DA_GiantSlayer_Radiant",
+    "Radiant Giant Slayer",
+    true,
+    0
+   ]
+  ],
+  "DA_StrikersF": [
+   [
+    "DA_StrikersFlailRadiant",
+    "Radiant Striker's Flail",
+    true,
+    0
+   ],
+   [
+    "DA_StrikersFlail",
+    "Striker's Flail",
+    true,
+    2
+   ]
+  ],
+  "DA_Item_Arti": [
+   [
+    "DA_Item_Artifact_TalismanOfAscension",
+    "Talisman of Ascension",
+    true,
+    0
+   ]
+  ],
+  "DA_Reforger": [
+   [
+    "DA_Reforger",
+    "Reforger",
+    true,
+    0
+   ]
+  ],
+  "DA_KDA19_Emb": [
+   [
+    "DA_KDA19_Emblem",
+    "K/DA Emblem",
+    true,
+    2
+   ]
+  ],
+  "DA_Heartstee": [
+   [
+    "DA_Heartsteel19_Emblem",
+    "Heartsteel Emblem",
+    true,
+    2
+   ],
+   [
+    "DA_Heartsteel19_PrismaticQuestItem",
+    "Heartsteel Prismatic Quest",
+    true,
+    0
+   ]
+  ],
+  "DA_Arcanist1": [
+   [
+    "DA_Arcanist19_Emblem",
+    "Arcanist Emblem",
+    true,
+    2
+   ]
+  ],
+  "DA_Bodyguard": [
+   [
+    "DA_Bodyguard19_Emblem",
+    "Bodyguard Emblem",
+    true,
+    2
+   ],
+   [
+    "DA_BodyguardTraining",
+    "Bodyguard Training",
+    true,
+    0
+   ]
+  ],
+  "DA_IllBeats1": [
+   [
+    "DA_IllBeats19_Emblem",
+    "IllBeats Emblem",
+    true,
+    2
+   ]
+  ],
+  "DA_DemonVisi": [
+   [
+    "DA_DemonVision19_Emblem",
+    "Rock Emblem",
+    true,
+    2
+   ],
+   [
+    "DA_DemonVision19_Deathbringer",
+    "Deathbringer",
+    true,
+    0
+   ],
+   [
+    "DA_DemonVision19_RockAllNite",
+    "Rock All Nite",
+    true,
+    0
+   ]
+  ],
+  "DA_Oceansong": [
+   [
+    "DA_Oceansong19_Emblem",
+    "Beach Pop Emblem",
+    true,
+    2
+   ],
+   [
+    "DA_Oceansong19_EconAugment",
+    "Unearthed Treasure",
+    true,
+    0
+   ]
+  ],
+  "DA_Pentakill": [
+   [
+    "DA_Pentakill19_Emblem",
+    "Pentakill Emblem",
+    true,
+    2
+   ],
+   [
+    "DA_Pentakill19_PrismaticQuestItem",
+    "Pentakill Prismatic Quest",
+    true,
+    0
+   ],
+   [
+    "DA_Pentakill19_GatheringStorm",
+    "Gathering Storm",
+    true,
+    0
+   ]
+  ],
+  "DA_Jazz19_Em": [
+   [
+    "DA_Jazz19_Emblem",
+    "Jazz Emblem",
+    true,
+    0
+   ]
+  ],
+  "DA_TrueDamag": [
+   [
+    "DA_TrueDamage19_Emblem",
+    "True Damage Emblem",
+    true,
+    0
+   ],
+   [
+    "DA_TrueDamage19_PrismaticQuestItem",
+    "True Damage Prismatic Quest",
+    true,
+    0
+   ],
+   [
+    "DA_TrueDamage19_PainIntoPassion",
+    "Pain into Passion",
+    true,
+    0
+   ]
+  ],
+  "DA_Swiftstri": [
+   [
+    "DA_Swiftstriker19_Emblem",
+    "Swiftstriker Emblem",
+    true,
+    2
+   ],
+   [
+    "DA_Swiftstriker19_DeathByAThousandCuts",
+    "Death by a Thousand Cuts",
+    true,
+    0
+   ]
+  ],
+  "DA_Renegade1": [
+   [
+    "DA_Renegade19_Emblem",
+    "Renegade Emblem",
+    true,
+    2
+   ],
+   [
+    "DA_Renegade19_HighRolling",
+    "High Rolling",
+    true,
+    0
+   ]
+  ],
+  "DA_Virtuosos": [
+   [
+    "DA_Virtuosos19_Emblem",
+    "Classical Emblem",
+    true,
+    2
+   ]
+  ],
+  "DA_Choreogra": [
+   [
+    "DA_Choreographer19_Emblem",
+    "Choreographer Emblem",
+    true,
+    0
+   ],
+   [
+    "DA_Choreographer19_DanceParty",
+    "Dance Party",
+    true,
+    0
+   ]
+  ],
+  "DA_Juggernau": [
+   [
+    "DA_Juggernaut19_Emblem",
+    "Juggernaut Emblem",
+    true,
+    0
+   ]
+  ],
+  "DA_Manager19": [
+   [
+    "DA_Manager19_Emblem",
+    "Manager Emblem",
+    true,
+    0
+   ]
+  ],
+  "DA_Mosher19_": [
+   [
+    "DA_Mosher19_Emblem",
+    "Slayer Emblem",
+    true,
+    2
+   ]
+  ],
+  "DA_Hitmaker1": [
+   [
+    "DA_Hitmaker19_Emblem",
+    "Hitmaker Emblem",
+    true,
+    2
+   ]
+  ],
+  "DA_Frontman1": [
+   [
+    "DA_Frontman19_Emblem",
+    "Frontman Emblem",
+    true,
+    2
+   ]
+  ],
+  "DA_Heavensca": [
+   [
+    "DA_Heavenscale19_HeavenlyPrayer",
+    "Scroll of Heavenly Prayer",
+    true,
+    0
+   ],
+   [
+    "DA_Heavenscale19_DangerousItem",
+    "Scroll of The Beast",
+    true,
+    0
+   ],
+   [
+    "DA_Heavenscale19_TheImmortalJourney",
+    "The Immortal Journey",
+    true,
+    0
+   ]
+  ],
+  "DA_Bard19_Un": [
+   [
+    "DA_Bard19_UniqueItem",
+    "Bard's Horn of the Traveler",
+    true,
+    0
+   ]
+  ],
+  "DA_GlitterBo": [
+   [
+    "DA_GlitterBomb19_Emblem",
+    "Hyperpop Emblem",
+    true,
+    0
+   ]
+  ],
+  "DA_NashorsTo": [
+   [
+    "DA_NashorsTooth",
+    "Nashor's Tooth",
+    true,
+    2
+   ],
+   [
+    "DA_NashorsToothRadiant",
+    "Radiant Nashor's Tooth",
+    true,
+    0
+   ]
+  ],
+  "DA_RedBuff": [
+   [
+    "DA_RedBuff",
+    "Red Buff",
+    true,
+    2
+   ]
+  ],
+  "DA_RedBuffRa": [
+   [
+    "DA_RedBuffRadiant",
+    "Radiant Red Buff",
+    true,
+    0
+   ]
+  ],
+  "DA_KDA19_Pri": [
+   [
+    "DA_KDA19_PrismaticQuestItem",
+    "KDA Prismatic Quest",
+    true,
+    0
+   ]
+  ],
+  "DA_ZekesHera": [
+   [
+    "DA_ZekesHerald",
+    "Zeke's Herald",
+    true,
+    0
+   ]
+  ],
+  "DA_RanduinsO": [
+   [
+    "DA_RanduinsOmen",
+    "Randuin's Omen",
+    true,
+    0
+   ]
+  ],
+  "DA_ChaliceOf": [
+   [
+    "DA_ChaliceOfPower",
+    "Chalice of Power",
+    true,
+    0
+   ]
+  ],
+  "DA_ZZRotPort": [
+   [
+    "DA_ZZRotPortal",
+    "Zz'Rot Portal",
+    true,
+    0
+   ]
+  ],
+  "DA_ScissorSa": [
+   [
+    "DA_ScissorSalvager",
+    "Salvager",
+    true,
+    0
+   ]
+  ],
+  "TFT_Emblem_": [
+   [
+    "TFT_Emblem_CHANGEME",
+    "Prodigy Emblem",
+    true,
+    2
+   ]
+  ],
+  "DA_LuckyItem": [
+   [
+    "DA_LuckyItemChest",
+    "Lucky Item Chest",
+    true,
+    0
+   ]
+  ],
+  "DA_RadiantLu": [
+   [
+    "DA_RadiantLuckyItemChest",
+    "Radiant Lucky Item Chest",
+    true,
+    0
+   ]
+  ],
+  "DA_Masterwor": [
+   [
+    "DA_MasterworkUpgrade",
+    "Masterwork Upgrade",
+    true,
+    0
+   ]
+  ],
+  "TFT_Consumable_": [
+   [
+    "TFT_Consumable_ChampionDuplicator_I",
+    "Tiny Champion Duplicator",
+    true,
+    0
+   ],
+   [
+    "TFT_Consumable_ShadowTransformer",
+    "Shadow Transformer",
+    true,
+    0
+   ],
+   [
+    "TFT_Consumable_ItemRemover_UsesLeft8",
+    "Magnetic Remover <rules>(8 uses left!)</rules>",
+    true,
+    0
+   ],
+   [
+    "TFT_Consumable_ItemRemover_UsesLeft9",
+    "Magnetic Remover <rules>(9 uses left!)</rules>",
+    true,
+    0
+   ],
+   [
+    "TFT_Consumable_ItemReroller",
+    "Reforger",
+    true,
+    0
+   ],
+   [
+    "TFT_Consumable_ItemRemover_UsesLeft2",
+    "Magnetic Remover <rules>(2 uses left!)</rules>",
+    true,
+    0
+   ],
+   [
+    "TFT_Consumable_ItemReroller_UsesLeft10",
+    "Reforger <rules>(10 uses left!)</rules>",
+    true,
+    0
+   ],
+   [
+    "TFT_Consumable_ItemRemover_UsesLeft3",
+    "Magnetic Remover <rules>(3 uses left!)</rules>",
+    true,
+    0
+   ],
+   [
+    "TFT_Consumable_ItemRemover_UsesLeft4",
+    "Magnetic Remover <rules>(4 uses left!)</rules>",
+    true,
+    0
+   ],
+   [
+    "TFT_Consumable_ItemRemover_UsesLeft5",
+    "Magnetic Remover <rules>(5 uses left!)</rules>",
+    true,
+    0
+   ],
+   [
+    "TFT_Consumable_ItemRemover_UsesLeft6",
+    "Magnetic Remover <rules>(6 uses left!)</rules>",
+    true,
+    0
+   ],
+   [
+    "TFT_Consumable_ItemRemover_UsesLeft7",
+    "Magnetic Remover <rules>(7 uses left!)</rules>",
+    true,
+    0
+   ]
+  ],
+  "DA_LevelUp": [
+   [
+    "DA_LevelUp",
+    "Level Up!",
+    true,
+    0
+   ]
+  ],
+  "DA_HedgeFund": [
+   [
+    "DA_HedgeFund",
+    "Hedge Fund",
+    true,
+    0
+   ]
+  ],
+  "DA_WorththeW": [
+   [
+    "DA_WorththeWait",
+    "Worth the Wait",
+    true,
+    0
+   ],
+   [
+    "DA_WorththeWaitII",
+    "Worth the Wait II",
+    true,
+    0
+   ]
+  ],
+  "DA_PatientSt": [
+   [
+    "DA_PatientStudy",
+    "Patient Study",
+    true,
+    0
+   ]
+  ],
+  "DA_BuriedTre": [
+   [
+    "DA_BuriedTreasuresIII",
+    "Buried Treasures III",
+    true,
+    0
+   ]
+  ],
+  "DA_GlassCann": [
+   [
+    "DA_GlassCannon_Gold",
+    "Glass Cannon II",
+    true,
+    0
+   ],
+   [
+    "DA_GlassCannon_Silver",
+    "Glass Cannon",
+    true,
+    0
+   ]
+  ],
+  "DA_ItemGrabB": [
+   [
+    "DA_ItemGrabBag",
+    "Item Grab Bag",
+    true,
+    0
+   ]
+  ],
+  "DA_CalledSho": [
+   [
+    "DA_CalledShot",
+    "Called Shot",
+    true,
+    0
+   ]
+  ],
+  "DA_HeroicGra": [
+   [
+    "DA_HeroicGrabBag",
+    "Heroic Grab Bag",
+    true,
+    0
+   ],
+   [
+    "DA_HeroicGrabBagPlus",
+    "Heroic Grab Bag+",
+    true,
+    0
+   ],
+   [
+    "DA_HeroicGrabBagPlusPlus",
+    "Heroic Grab Bag++",
+    true,
+    0
+   ]
+  ],
+  "DA_Investmen": [
+   [
+    "DA_InvestmentStrategy",
+    "Investment Strategy II",
+    true,
+    0
+   ],
+   [
+    "DA_InvestmentStrategyI",
+    "Investment Strategy",
+    true,
+    0
+   ]
+  ],
+  "DA_OneBuffTw": [
+   [
+    "DA_OneBuffTwoBuff",
+    "One Buff Two Buff",
+    true,
+    0
+   ]
+  ],
+  "DA_PortableF": [
+   [
+    "DA_PortableForge",
+    "Portable Forge",
+    true,
+    0
+   ]
+  ],
+  "DA_SilverSpo": [
+   [
+    "DA_SilverSpoon",
+    "Silver Spoon",
+    true,
+    0
+   ]
+  ],
+  "DA_Calculate": [
+   [
+    "DA_CalculatedLoss",
+    "Calculated Loss",
+    true,
+    0
+   ]
+  ],
+  "DA_RollingFo": [
+   [
+    "DA_RollingForDays",
+    "Rolling For Days",
+    true,
+    0
+   ]
+  ],
+  "DA_LatentFor": [
+   [
+    "DA_LatentForge",
+    "Latent Forge",
+    true,
+    0
+   ]
+  ],
+  "DA_IronAsset": [
+   [
+    "DA_IronAssets",
+    "Iron Assets",
+    true,
+    0
+   ]
+  ],
+  "DA_InvestedP": [
+   [
+    "DA_InvestedPlus",
+    "Invested+",
+    true,
+    0
+   ],
+   [
+    "DA_InvestedPlusPlus",
+    "Invested++",
+    true,
+    0
+   ]
+  ],
+  "DA_HealingOr": [
+   [
+    "DA_HealingOrbsI",
+    "Healing Orbs",
+    true,
+    0
+   ],
+   [
+    "DA_HealingOrbsII",
+    "Healing Orbs II",
+    true,
+    0
+   ]
+  ],
+  "DA_ShoppingS": [
+   [
+    "DA_ShoppingSpree",
+    "Shopping Spree",
+    true,
+    0
+   ]
+  ],
+  "DA_SwordOver": [
+   [
+    "DA_SwordOverflow",
+    "Sword Overflow",
+    true,
+    0
+   ]
+  ],
+  "DA_TradeSect": [
+   [
+    "DA_TradeSector",
+    "Trade Sector",
+    true,
+    0
+   ],
+   [
+    "DA_TradeSectorPlus",
+    "Trade Sector+",
+    true,
+    0
+   ]
+  ],
+  "DA_UpwardMob": [
+   [
+    "DA_UpwardMobility",
+    "Upward Mobility",
+    true,
+    0
+   ]
+  ],
+  "DA_Caretaker": [
+   [
+    "DA_CaretakersFavor",
+    "Caretaker's Favor",
+    true,
+    0
+   ],
+   [
+    "DA_CaretakersAlly",
+    "Caretaker's Ally",
+    true,
+    0
+   ]
+  ],
+  "DA_YoungAndW": [
+   [
+    "DA_YoungAndWildAndFree",
+    "Young and Wild and Free",
+    true,
+    0
+   ]
+  ],
+  "DA_BeltOverf": [
+   [
+    "DA_BeltOverflow",
+    "Belt Overflow",
+    true,
+    0
+   ]
+  ],
+  "DA_Prismatic": [
+   [
+    "DA_PrismaticTicket",
+    "Prismatic Ticket",
+    true,
+    0
+   ],
+   [
+    "DA_PrismaticDestiny",
+    "Prismatic Destiny",
+    true,
+    0
+   ],
+   [
+    "DA_PrismaticDestinyPlus",
+    "Prismatic Destiny+",
+    true,
+    0
+   ]
+  ],
+  "DA_PatienceI": [
+   [
+    "DA_PatienceIsAVirtue",
+    "Patience Is A Virtue",
+    true,
+    0
+   ]
+  ],
+  "DA_LivingFor": [
+   [
+    "DA_LivingForge",
+    "Living Forge",
+    true,
+    0
+   ]
+  ],
+  "DA_Epoch": [
+   [
+    "DA_Epoch",
+    "Epoch",
+    true,
+    0
+   ]
+  ],
+  "DA_EpochPlus": [
+   [
+    "DA_EpochPlus",
+    "Epoch+",
+    true,
+    0
+   ]
+  ],
+  "DA_WandOverf": [
+   [
+    "DA_WandOverflow",
+    "Wand Overflow",
+    true,
+    0
+   ]
+  ],
+  "DA_Kingslaye": [
+   [
+    "DA_Kingslayer",
+    "Kingslayer",
+    true,
+    0
+   ]
+  ],
+  "DA_CookingPo": [
+   [
+    "DA_CookingPot",
+    "Cooking Pot",
+    true,
+    0
+   ]
+  ],
+  "DA_RadiantRe": [
+   [
+    "DA_RadiantRelic",
+    "Radiant Relics",
+    true,
+    0
+   ]
+  ],
+  "DA_HardBarga": [
+   [
+    "DA_HardBargain",
+    "Hard Bargain",
+    true,
+    0
+   ]
+  ],
+  "DA_Min_Max": [
+   [
+    "DA_Min_Max",
+    "Min-Max",
+    true,
+    0
+   ]
+  ],
+  "DA_FocusedFi": [
+   [
+    "DA_FocusedFire",
+    "Focused Fire",
+    true,
+    0
+   ]
+  ],
+  "DA_ExtraBuck": [
+   [
+    "DA_ExtraBuckles",
+    "Extra Buckles",
+    true,
+    0
+   ]
+  ],
+  "DA_Makeshift": [
+   [
+    "DA_MakeshiftArmorI",
+    "Makeshift Armor",
+    true,
+    0
+   ],
+   [
+    "DA_MakeshiftArmorII",
+    "Makeshift Armor II",
+    true,
+    0
+   ]
+  ],
+  "DA_CryMeARiv": [
+   [
+    "DA_CryMeARiver",
+    "Cry Me A River",
+    true,
+    0
+   ]
+  ],
+  "DA_BandOfThi": [
+   [
+    "DA_BandOfThieves",
+    "Band of Thieves",
+    true,
+    0
+   ],
+   [
+    "DA_BandOfThievesII",
+    "Band of Thieves II",
+    true,
+    0
+   ],
+   [
+    "DA_BandOfThievesIIPlus",
+    "Band of Thieves II+",
+    true,
+    0
+   ],
+   [
+    "DA_BandOfThievesIIPlusPlus",
+    "Band of Thieves II++",
+    true,
+    0
+   ]
+  ],
+  "DA_GroupHugI": [
+   [
+    "DA_GroupHugI",
+    "Group Hug",
+    true,
+    0
+   ],
+   [
+    "DA_GroupHugII",
+    "Group Hug II",
+    true,
+    0
+   ]
+  ],
+  "DA_BacklineB": [
+   [
+    "DA_BacklineBlueprint",
+    "Backline Blueprint",
+    true,
+    0
+   ]
+  ],
+  "DA_GoldenEgg": [
+   [
+    "DA_GoldenEgg",
+    "The Golden Egg",
+    true,
+    0
+   ]
+  ],
+  "DA_BackupBow": [
+   [
+    "DA_BackupBows",
+    "Backup Bows",
+    true,
+    0
+   ]
+  ],
+  "DA_CarveAPat": [
+   [
+    "DA_CarveAPath",
+    "Carve a Path",
+    true,
+    0
+   ]
+  ],
+  "DA_LuckyGlov": [
+   [
+    "DA_LuckyGloves",
+    "Lucky Gloves",
+    true,
+    0
+   ],
+   [
+    "DA_LuckyGlovesPlus",
+    "Lucky Gloves+",
+    true,
+    0
+   ]
+  ],
+  "DA_MoneyHung": [
+   [
+    "DA_MoneyHungry_NotBroken",
+    "Money Hungry",
+    true,
+    0
+   ],
+   [
+    "DA_MoneyHungryPlus",
+    "Money Hungry+",
+    true,
+    0
+   ]
+  ],
+  "DA_MoneyMons": [
+   [
+    "DA_MoneyMonsoon",
+    "Money Monsoon",
+    true,
+    0
+   ]
+  ],
+  "DA_Slammin": [
+   [
+    "DA_Slammin",
+    "Slammin'",
+    true,
+    0
+   ]
+  ],
+  "DA_SlamminPl": [
+   [
+    "DA_SlamminPlus",
+    "Slammin'+",
+    true,
+    0
+   ]
+  ],
+  "DA_CraftedCr": [
+   [
+    "DA_CraftedCrafting",
+    "Crafted Crafting",
+    true,
+    0
+   ]
+  ],
+  "DA_PandorasI": [
+   [
+    "DA_PandorasItemsI",
+    "Pandora's Items",
+    true,
+    0
+   ],
+   [
+    "DA_PandorasItemsIIPlus",
+    "Pandora's Items II+",
+    true,
+    0
+   ],
+   [
+    "DA_PandorasItemsIII",
+    "Pandora's Items III",
+    true,
+    0
+   ],
+   [
+    "DA_PandorasItemsIIMinus",
+    "Pandora's Items II",
+    true,
+    0
+   ],
+   [
+    "DA_PandorasItemsIIPlusPlus",
+    "Pandora's Items II++",
+    true,
+    0
+   ]
+  ],
+  "DA_SalvageBi": [
+   [
+    "DA_SalvageBin",
+    "Salvage Bin",
+    true,
+    0
+   ],
+   [
+    "DA_SalvageBinPlus",
+    "Salvage Bin+",
+    true,
+    0
+   ]
+  ],
+  "DA_ClearMind": [
+   [
+    "DA_ClearMind",
+    "Clear Mind",
+    true,
+    0
+   ]
+  ],
+  "DA_Celestial": [
+   [
+    "DA_CelestialBlessingI",
+    "Celestial Blessing",
+    true,
+    0
+   ],
+   [
+    "DA_CelestialBlessingII",
+    "Celestial Blessing II",
+    true,
+    0
+   ],
+   [
+    "DA_CelestialBlessingIII",
+    "Celestial Blessing III",
+    true,
+    0
+   ]
+  ],
+  "DA_AdvancedL": [
+   [
+    "DA_AdvancedLoan",
+    "Advanced Loan",
+    true,
+    0
+   ],
+   [
+    "DA_AdvancedLoanPlus",
+    "Advanced Loan+",
+    true,
+    0
+   ]
+  ],
+  "DA_Pilfer": [
+   [
+    "DA_Pilfer",
+    "Pilfer",
+    true,
+    0
+   ]
+  ],
+  "DA_TeamBuild": [
+   [
+    "DA_TeamBuilding",
+    "Team Building",
+    true,
+    0
+   ]
+  ],
+  "DA_RadiantRa": [
+   [
+    "DA_RadiantRascal",
+    "Radiant Rascal",
+    true,
+    0
+   ]
+  ],
+  "DA_GainGold": [
+   [
+    "DA_GainGold",
+    "Gain 21 Gold",
+    true,
+    0
+   ]
+  ],
+  "DA_LateGameS": [
+   [
+    "DA_LateGameSpecialist",
+    "Late Game Specialist",
+    true,
+    0
+   ],
+   [
+    "DA_LateGameScaling",
+    "Late Game Scaling",
+    true,
+    0
+   ]
+  ],
+  "DA_SmallGrab": [
+   [
+    "DA_SmallGrabBag",
+    "Small Grab Bag",
+    true,
+    0
+   ]
+  ],
+  "DA_ForgeAFri": [
+   [
+    "DA_ForgeAFriend",
+    "Forge A Friend",
+    true,
+    0
+   ]
+  ],
+  "DA_HoldTheLi": [
+   [
+    "DA_HoldTheLine",
+    "Hold the Line",
+    true,
+    0
+   ]
+  ],
+  "DA_FindYourC": [
+   [
+    "DA_FindYourCenter",
+    "Find Your Center",
+    true,
+    0
+   ]
+  ],
+  "DA_LegionOfT": [
+   [
+    "DA_LegionOfThrees",
+    "Legion Of Threes",
+    true,
+    0
+   ]
+  ],
+  "DA_BirthdayR": [
+   [
+    "DA_BirthdayReunion",
+    "Birthday Reunion",
+    true,
+    0
+   ]
+  ],
+  "DA_Flexible": [
+   [
+    "DA_Flexible",
+    "Flexible",
+    true,
+    0
+   ]
+  ],
+  "DA_EpicRolld": [
+   [
+    "DA_EpicRolldown",
+    "Epic Rolldown",
+    true,
+    0
+   ]
+  ],
+  "DA_SoloPlate": [
+   [
+    "DA_SoloPlate",
+    "Solo Plate",
+    true,
+    0
+   ]
+  ],
+  "DA_TwinGuard": [
+   [
+    "DA_TwinGuardians",
+    "Twin Guardians",
+    true,
+    0
+   ]
+  ],
+  "DA_PromisedP": [
+   [
+    "DA_PromisedProtection",
+    "Promised Protection",
+    true,
+    0
+   ]
+  ],
+  "DA_CommerceC": [
+   [
+    "DA_CommerceCore",
+    "Commerce Core",
+    true,
+    0
+   ]
+  ],
+  "DA_SpeedyDou": [
+   [
+    "DA_SpeedyDoubleKill",
+    "Speedy Double Kill",
+    true,
+    0
+   ]
+  ],
+  "DA_ForgedInS": [
+   [
+    "DA_ForgedInStrength",
+    "Forged In Strength",
+    true,
+    0
+   ]
+  ],
+  "DA_SoulAwake": [
+   [
+    "DA_SoulAwakening",
+    "Soul Awakening",
+    true,
+    0
+   ]
+  ],
+  "DA_FlowingTe": [
+   [
+    "DA_FlowingTears",
+    "Flowing Tears",
+    true,
+    0
+   ]
+  ],
+  "DA_TheGolden": [
+   [
+    "DA_TheGoldenDragon",
+    "The Golden Dragon",
+    true,
+    0
+   ]
+  ],
+  "DA_Shimmersc": [
+   [
+    "DA_ShimmerscaleEssence",
+    "Shimmerscale Essence",
+    true,
+    0
+   ]
+  ],
+  "DA_Seraphims": [
+   [
+    "DA_SeraphimsStaff",
+    "Seraphim's Staff",
+    true,
+    0
+   ]
+  ],
+  "DA_ArcaneVik": [
+   [
+    "DA_ArcaneViktory",
+    "Arcane Viktor-y",
+    true,
+    0
+   ]
+  ],
+  "DA_GiantAndM": [
+   [
+    "DA_GiantAndMighty",
+    "Giant and Mighty",
+    true,
+    0
+   ]
+  ],
+  "DA_WovenMagi": [
+   [
+    "DA_WovenMagic",
+    "Woven Magic",
+    true,
+    0
+   ]
+  ],
+  "DA_MaxBuild": [
+   [
+    "DA_MaxBuild",
+    "Max Build",
+    true,
+    0
+   ]
+  ],
+  "DA_Hustler": [
+   [
+    "DA_Hustler",
+    "Hustler",
+    true,
+    0
+   ]
+  ],
+  "DA_SliceOfLi": [
+   [
+    "DA_SliceOfLife",
+    "Slice of Life",
+    true,
+    0
+   ]
+  ],
+  "DA_SoloLevel": [
+   [
+    "DA_SoloLeveling",
+    "Solo Leveling",
+    true,
+    0
+   ]
+  ],
+  "DA_Augmented": [
+   [
+    "DA_AugmentedPower",
+    "Augmented Power",
+    true,
+    0
+   ]
+  ],
+  "DA_Staffsmit": [
+   [
+    "DA_Staffsmith",
+    "Staffsmith II",
+    true,
+    0
+   ]
+  ],
+  "DA_Swordsmit": [
+   [
+    "DA_Swordsmith",
+    "Swordsmith II",
+    true,
+    0
+   ]
+  ],
+  "DA_InfinityP": [
+   [
+    "DA_InfinityProtection",
+    "Infinity Protection",
+    true,
+    0
+   ]
+  ],
+  "DA_WeStickTo": [
+   [
+    "DA_WeStickTogether",
+    "We Stick Together",
+    true,
+    0
+   ]
+  ],
+  "DA_Electroch": [
+   [
+    "DA_ElectrochargeI",
+    "Electrocharge",
+    true,
+    0
+   ],
+   [
+    "DA_ElectrochargeII",
+    "Electrocharge II",
+    true,
+    0
+   ]
+  ],
+  "DA_DoubleTro": [
+   [
+    "DA_DoubleTrouble",
+    "Double Trouble",
+    true,
+    0
+   ]
+  ],
+  "DA_Cognitive": [
+   [
+    "DA_CognitiveOverload",
+    "Cognitive Overload",
+    true,
+    0
+   ],
+   [
+    "DA_CognitiveTax",
+    "Cognitive Tax",
+    true,
+    0
+   ],
+   [
+    "DA_CognitiveTaxPlus",
+    "Cognitive Tax+",
+    true,
+    0
+   ]
+  ],
+  "DA_Dummify": [
+   [
+    "DA_Dummify",
+    "Dummify",
+    true,
+    0
+   ]
+  ],
+  "DA_EarlyLear": [
+   [
+    "DA_EarlyLearnings",
+    "Early Learnings",
+    true,
+    0
+   ]
+  ],
+  "DA_KickStart": [
+   [
+    "DA_KickStart",
+    "Kick Start",
+    true,
+    0
+   ]
+  ],
+  "DA_BaronsLai": [
+   [
+    "DA_BaronsLair",
+    "Baron's Lair",
+    true,
+    0
+   ]
+  ],
+  "DA_HeartOfSt": [
+   [
+    "DA_HeartOfSteel",
+    "Heart of Steel",
+    true,
+    0
+   ]
+  ],
+  "DA_CursedCro": [
+   [
+    "DA_CursedCrown",
+    "Cursed Crown",
+    true,
+    0
+   ]
+  ],
+  "DA_Corrosion": [
+   [
+    "DA_Corrosion",
+    "Corrosion",
+    true,
+    0
+   ]
+  ],
+  "DA_BoxingLes": [
+   [
+    "DA_BoxingLessons",
+    "Boxing Lessons",
+    true,
+    0
+   ]
+  ],
+  "DA_Ascension": [
+   [
+    "DA_Ascension",
+    "Ascension",
+    true,
+    0
+   ]
+  ],
+  "DA_NoScoutNo": [
+   [
+    "DA_NoScoutNoPivot",
+    "NO SCOUT NO PIVOT",
+    true,
+    0
+   ]
+  ],
+  "DA_GildedSte": [
+   [
+    "DA_GildedSteel",
+    "Gilded Steel",
+    true,
+    0
+   ]
+  ],
+  "DA_Replicati": [
+   [
+    "DA_Replication",
+    "Replication",
+    true,
+    0
+   ]
+  ],
+  "DA_SweetTrea": [
+   [
+    "DA_SweetTreats",
+    "Sweet Treats",
+    true,
+    0
+   ]
+  ],
+  "DA_MagicRoll": [
+   [
+    "DA_MagicRoll",
+    "Magic Roll",
+    true,
+    0
+   ]
+  ],
+  "DA_SlightlyM": [
+   [
+    "DA_SlightlyMagicRoll",
+    "Slightly Magic Roll",
+    true,
+    0
+   ]
+  ],
+  "DA_ExpectedU": [
+   [
+    "DA_ExpectedUnexpectedness",
+    "Expected Unexpectedness",
+    true,
+    0
+   ]
+  ],
+  "DA_Frontline": [
+   [
+    "DA_FrontlineFoundation",
+    "Frontline Foundation",
+    true,
+    0
+   ]
+  ],
+  "DA_SpiritOfR": [
+   [
+    "DA_SpiritOfRedemption",
+    "Spirit Of Redemption",
+    true,
+    0
+   ]
+  ],
+  "DA_TheTower": [
+   [
+    "DA_TheTower",
+    "The Tower",
+    true,
+    0
+   ]
+  ],
+  "DA_Exclusive": [
+   [
+    "DA_ExclusiveCustomization",
+    "Exclusive Customization",
+    true,
+    0
+   ]
+  ],
+  "DA_Warpath": [
+   [
+    "DA_Warpath",
+    "Warpath",
+    true,
+    0
+   ]
+  ],
+  "DA_DeadlierB": [
+   [
+    "DA_DeadlierBlades",
+    "Deadlier Blades",
+    true,
+    0
+   ]
+  ],
+  "DA_FeelingLu": [
+   [
+    "DA_FeelingLucky",
+    "Feeling Lucky",
+    true,
+    0
+   ]
+  ],
+  "DA_ComebackS": [
+   [
+    "DA_ComebackStory",
+    "Comeback Story",
+    true,
+    0
+   ]
+  ],
+  "DA_CallToCha": [
+   [
+    "DA_CallToChaos",
+    "Call To Chaos",
+    true,
+    0
+   ]
+  ],
+  "DA_LuxurySub": [
+   [
+    "DA_LuxurySubscription",
+    "Luxury Subscription",
+    true,
+    0
+   ]
+  ],
+  "DA_NestingAn": [
+   [
+    "DA_NestingAnvils",
+    "Nesting Anvils",
+    true,
+    0
+   ],
+   [
+    "DA_NestingAnvilsPlus",
+    "Nesting Anvils+",
+    true,
+    0
+   ]
+  ],
+  "DA_ChampDeli": [
+   [
+    "DA_ChampDelivery",
+    "Champ Delivery",
+    true,
+    0
+   ],
+   [
+    "DA_ChampDeliveryPlus",
+    "Champ Delivery+",
+    true,
+    0
+   ],
+   [
+    "DA_ChampDeliveryPlusPlus",
+    "Champ Delivery++",
+    true,
+    0
+   ]
+  ],
+  "DA_Verticali": [
+   [
+    "DA_VerticalityI",
+    "Verticality",
+    true,
+    0
+   ],
+   [
+    "DA_VerticalityII",
+    "Verticality II",
+    true,
+    0
+   ],
+   [
+    "DA_VerticalityIII",
+    "Verticality III",
+    true,
+    0
+   ]
+  ],
+  "DA_CapitalGa": [
+   [
+    "DA_CapitalGainsI",
+    "Capital Gains",
+    true,
+    0
+   ],
+   [
+    "DA_CapitalGainsII",
+    "Capital Gains II",
+    true,
+    0
+   ]
+  ],
+  "DA_FutureFoc": [
+   [
+    "DA_FutureFocused",
+    "Future Focused",
+    true,
+    0
+   ]
+  ],
+  "DA_QuickStre": [
+   [
+    "DA_QuickStreaks",
+    "Quick Streaks",
+    true,
+    0
+   ]
+  ],
+  "DA_Cluttered": [
+   [
+    "DA_ClutteredMind",
+    "Cluttered Mind",
+    true,
+    0
+   ]
+  ],
+  "DA_BirthdayP": [
+   [
+    "DA_BirthdayPresent",
+    "Birthday Present",
+    true,
+    0
+   ]
+  ],
+  "DA_GoldenGam": [
+   [
+    "DA_GoldenGamble",
+    "Golden Gamble",
+    true,
+    0
+   ],
+   [
+    "DA_GoldenGamblePlus",
+    "Golden Gamble+",
+    true,
+    0
+   ],
+   [
+    "DA_GoldenGamblePlusPlus",
+    "Golden Gamble++",
+    true,
+    0
+   ]
+  ],
+  "DA_UrfsGrabB": [
+   [
+    "DA_UrfsGrabBag",
+    "Urf's Grab Bag",
+    true,
+    0
+   ]
+  ],
+  "DA_URF": [
+   [
+    "DA_URF",
+    "U.R.F",
+    true,
+    0
+   ]
+  ],
+  "DA_PartialAs": [
+   [
+    "DA_PartialAscension",
+    "Partial Ascension",
+    true,
+    0
+   ]
+  ],
+  "DA_Expeditio": [
+   [
+    "DA_Expedition",
+    "Expedition",
+    true,
+    0
+   ]
+  ],
+  "DA_TonsOfSta": [
+   [
+    "DA_TonsOfStatsI",
+    "Tons of Stats!",
+    true,
+    0
+   ],
+   [
+    "DA_TonsOfStatsII",
+    "TONS of Stats!",
+    true,
+    0
+   ]
+  ],
+  "DA_BoosterPa": [
+   [
+    "DA_BoosterPack",
+    "Booster Pack",
+    true,
+    0
+   ],
+   [
+    "DA_BoosterPackPlus",
+    "Booster Pack+",
+    true,
+    0
+   ],
+   [
+    "DA_BoosterPackPlusPlus",
+    "Booster Pack++",
+    true,
+    0
+   ]
+  ],
+  "DA_Cyberneti": [
+   [
+    "DA_CyberneticUplink_Gold",
+    "Cybernetic Uplink",
+    true,
+    0
+   ],
+   [
+    "DA_CyberneticImplants_Gold",
+    "Cybernetic Implants",
+    true,
+    0
+   ]
+  ],
+  "DA_PlotArmor": [
+   [
+    "DA_PlotArmor",
+    "Plot Armor",
+    true,
+    0
+   ]
+  ],
+  "DA_ItsMeBaby": [
+   [
+    "DA_ItsMeBaby",
+    "It's Me, Baby",
+    true,
+    0
+   ]
+  ],
+  "DA_DeadlierC": [
+   [
+    "DA_DeadlierCaps",
+    "Deadlier Caps",
+    true,
+    0
+   ]
+  ],
+  "DA_GoldDesti": [
+   [
+    "DA_GoldDestiny",
+    "Gold Destiny",
+    true,
+    0
+   ],
+   [
+    "DA_GoldDestinyPlus",
+    "Gold Destiny+",
+    true,
+    0
+   ]
+  ],
+  "DA_SilverDes": [
+   [
+    "DA_SilverDestiny",
+    "Silver Destiny",
+    true,
+    0
+   ],
+   [
+    "DA_SilverDestinyPlus",
+    "Silver Destiny+",
+    true,
+    0
+   ],
+   [
+    "DA_SilverDestinyPlusPlus",
+    "Silver Destiny++",
+    true,
+    0
+   ]
+  ],
+  "DA_MissedCon": [
+   [
+    "DA_MissedConnections",
+    "Missed Connections",
+    true,
+    0
+   ]
+  ],
+  "DA_Construct": [
+   [
+    "DA_ConstructACompanion",
+    "Construct a Companion",
+    true,
+    0
+   ]
+  ],
+  "DA_Spreading": [
+   [
+    "DA_SpreadingRoots",
+    "Spreading Roots",
+    true,
+    0
+   ],
+   [
+    "DA_SpreadingRootsPlus",
+    "Spreading Roots+",
+    true,
+    0
+   ]
+  ],
+  "DA_TheTraitT": [
+   [
+    "DA_TheTraitTree",
+    "The Trait Tree",
+    true,
+    0
+   ],
+   [
+    "DA_TheTraitTreePlus",
+    "The Trait Tree+",
+    true,
+    0
+   ]
+  ],
+  "DA_TimeSkip": [
+   [
+    "DA_TimeSkip",
+    "Time Skip",
+    true,
+    0
+   ]
+  ],
+  "DA_TraitLadd": [
+   [
+    "DA_TraitLadder",
+    "Trait Ladder",
+    true,
+    0
+   ]
+  ],
+  "DA_PandorasB": [
+   [
+    "DA_PandorasBench",
+    "Pandora's Bench",
+    true,
+    0
+   ],
+   [
+    "DA_PandorasBox",
+    "Supercombobulator",
+    true,
+    0
+   ]
+  ],
+  "DA_Recombobu": [
+   [
+    "DA_Recombobulator",
+    "Recombobulator",
+    true,
+    0
+   ]
+  ],
+  "DA_19_Arcani": [
+   [
+    "DA_19_ArcanistCrown",
+    "Arcanist Crown",
+    true,
+    0
+   ],
+   [
+    "DA_19_ArcanistCirclet",
+    "Arcanist Circlet",
+    true,
+    0
+   ]
+  ],
+  "DA_19_Choreo": [
+   [
+    "DA_19_ChoreographerCrown",
+    "Choreographer Crown",
+    true,
+    0
+   ],
+   [
+    "DA_19_ChoreographerCirclet",
+    "Choreographer Circlet",
+    true,
+    0
+   ]
+  ],
+  "DA_19_DemonV": [
+   [
+    "DA_19_DemonVisionCrown",
+    "Rock Crown",
+    true,
+    0
+   ],
+   [
+    "DA_19_DemonVisionCirclet",
+    "Rock Circlet",
+    true,
+    0
+   ]
+  ],
+  "DA_19_Hearts": [
+   [
+    "DA_19_HeartsteelCrown",
+    "Heartsteel Crown",
+    true,
+    0
+   ],
+   [
+    "DA_19_HeartsteelCirclet",
+    "Heartsteel Circlet",
+    true,
+    0
+   ],
+   [
+    "DA_19_HeartsteelPrismaticTour",
+    "Heartsteel Prismatic Tour",
+    true,
+    0
+   ],
+   [
+    "DA_19_HeartsteelPrismaticTourPlus",
+    "Heartsteel Prismatic Tour+",
+    true,
+    0
+   ]
+  ],
+  "DA_19_Hitmak": [
+   [
+    "DA_19_HitmakerCrown",
+    "Hitmaker Crown",
+    true,
+    0
+   ],
+   [
+    "DA_19_HitmakerCirclet",
+    "Hitmaker Circlet",
+    true,
+    0
+   ]
+  ],
+  "DA_19_IllBea": [
+   [
+    "DA_19_IllBeatsCrown",
+    "Illbeats Crown",
+    true,
+    0
+   ],
+   [
+    "DA_19_IllBeatsCirclet",
+    "Illbeats Circlet",
+    true,
+    0
+   ]
+  ],
+  "DA_19_IonicS": [
+   [
+    "DA_19_IonicSparkCrown",
+    "Ionic Spark Crown",
+    true,
+    0
+   ],
+   [
+    "DA_19_IonicSparkCirclet",
+    "Ionic Spark Circlet",
+    true,
+    0
+   ],
+   [
+    "DA_19_IonicSparkPrismaticTour",
+    "Ionic Spark Prismatic Tour",
+    true,
+    0
+   ],
+   [
+    "DA_19_IonicSparkPrismaticTourPlus",
+    "Ionic Spark Prismatic Tour+",
+    true,
+    0
+   ]
+  ],
+  "DA_19_JazzCr": [
+   [
+    "DA_19_JazzCrown",
+    "Jazz Crown",
+    true,
+    0
+   ]
+  ],
+  "DA_19_KDACro": [
+   [
+    "DA_19_KDACrown",
+    "K/DA Crown",
+    true,
+    0
+   ]
+  ],
+  "DA_19_Mosher": [
+   [
+    "DA_19_MosherCrown",
+    "Slayer Crown",
+    true,
+    0
+   ],
+   [
+    "DA_19_MosherCirclet",
+    "Slayer Circlet",
+    true,
+    0
+   ]
+  ],
+  "DA_19_OceanS": [
+   [
+    "DA_19_OceanSongCrown",
+    "Beach Pop Crown",
+    true,
+    0
+   ],
+   [
+    "DA_19_OceanSongCirclet",
+    "Beach Pop Circlet",
+    true,
+    0
+   ]
+  ],
+  "DA_19_Pentak": [
+   [
+    "DA_19_PentakillCrown",
+    "Pentakill Crown",
+    true,
+    0
+   ],
+   [
+    "DA_19_PentakillCirclet",
+    "Pentakill Circlet",
+    true,
+    0
+   ],
+   [
+    "DA_19_PentakillPrismaticTour",
+    "Pentakill Prismatic Tour",
+    true,
+    0
+   ],
+   [
+    "DA_19_PentakillPrismaticTourPlus",
+    "Pentakill Prismatic Tour+",
+    true,
+    0
+   ]
+  ],
+  "DA_19_Renega": [
+   [
+    "DA_19_RenegadeCrown",
+    "Renegade Crown",
+    true,
+    0
+   ],
+   [
+    "DA_19_RenegadeCirclet",
+    "Renegade Circlet",
+    true,
+    0
+   ]
+  ],
+  "DA_19_Swifts": [
+   [
+    "DA_19_SwiftstrikerCrown",
+    "Swiftstriker Crown",
+    true,
+    0
+   ],
+   [
+    "DA_19_SwiftstrikerCirclet",
+    "Swiftstriker Circlet",
+    true,
+    0
+   ]
+  ],
+  "DA_19_TrueDa": [
+   [
+    "DA_19_TrueDamageCrown",
+    "True Damage Crown",
+    true,
+    0
+   ],
+   [
+    "DA_19_TrueDamageCirclet",
+    "True Damage Circlet",
+    true,
+    0
+   ],
+   [
+    "DA_19_TrueDamagePrismaticTour",
+    "True Damage Prismatic Tour",
+    true,
+    0
+   ]
+  ],
+  "DA_19_Virtuo": [
+   [
+    "DA_19_VirtuososCrown",
+    "Classical Crown",
+    true,
+    0
+   ],
+   [
+    "DA_19_VirtuososCirclet",
+    "Classical Circlet",
+    true,
+    0
+   ]
+  ],
+  "DA_19_JazzCi": [
+   [
+    "DA_19_JazzCirclet",
+    "Jazz Circlet",
+    true,
+    0
+   ]
+  ],
+  "DA_19_KDACir": [
+   [
+    "DA_19_KDACirclet",
+    "K/DA Circlet",
+    true,
+    0
+   ]
+  ],
+  "DA_Glitterbo": [
+   [
+    "DA_Glitterbomb19_RerollExe",
+    "reroll.exe",
+    true,
+    0
+   ]
+  ],
+  "DA_MadScienc": [
+   [
+    "DA_MadScience",
+    "Mad Science",
+    true,
+    0
+   ]
+  ],
+  "DA_19_AimHig": [
+   [
+    "DA_19_AimHigh",
+    "Aim High",
+    true,
+    0
+   ]
+  ],
+  "DA_CritQuint": [
+   [
+    "DA_CritQuintessence",
+    "Crit Rune",
+    true,
+    0
+   ]
+  ],
+  "DA_19_Pyrami": [
+   [
+    "DA_19_PyramidScheme",
+    "Pyramid Scheme",
+    true,
+    0
+   ],
+   [
+    "DA_19_PyramidScheme_Level2",
+    "Pyramid Scheme, Level 2",
+    true,
+    0
+   ],
+   [
+    "DA_19_PyramidScheme_Level3",
+    "Pyramid Scheme, Level 3",
+    true,
+    0
+   ],
+   [
+    "DA_19_PyramidScheme_Level4",
+    "Pyramid Scheme, Level 4",
+    true,
+    0
+   ],
+   [
+    "DA_19_PyramidScheme_Level5",
+    "Pyramid Scheme, Level 5",
+    true,
+    0
+   ],
+   [
+    "DA_19_PyramidScheme_Level6",
+    "Pyramid Scheme, Level 6",
+    true,
+    0
+   ],
+   [
+    "DA_19_PyramidScheme_Level7",
+    "Pyramid Scheme, Level 7",
+    true,
+    0
+   ],
+   [
+    "DA_19_PyramidScheme_Level8",
+    "Pyramid Scheme, Level 8",
+    true,
+    0
+   ]
+  ],
+  "DA_Duplicato": [
+   [
+    "DA_DuplicatorDeal",
+    "Duplicator Deal",
+    true,
+    0
+   ]
+  ],
+  "DA_BeltSmith": [
+   [
+    "DA_BeltSmith1",
+    "Beltsmith",
+    true,
+    0
+   ],
+   [
+    "DA_BeltSmith2",
+    "Beltsmith II",
+    true,
+    0
+   ]
+  ],
+  "DA_SwordSmit": [
+   [
+    "DA_SwordSmith1",
+    "Swordsmith",
+    true,
+    0
+   ]
+  ],
+  "DA_StaffSmit": [
+   [
+    "DA_StaffSmith1",
+    "Staffsmith",
+    true,
+    0
+   ]
+  ],
+  "DA_19_KDAPri": [
+   [
+    "DA_19_KDAPrismaticTour",
+    "K/DA Prismatic Tour",
+    true,
+    0
+   ],
+   [
+    "DA_19_KDAPrismaticTourPlus",
+    "K/DA Prismatic Tour+",
+    true,
+    0
+   ]
+  ],
+  "DA_Cloning": [
+   [
+    "DA_Cloning",
+    "Cloning",
+    true,
+    0
+   ]
+  ],
+  "DA_VIPAccess": [
+   [
+    "DA_VIPAccess",
+    "Blind Box",
+    true,
+    0
+   ],
+   [
+    "DA_VIPAccessPlus",
+    "Blind Box",
+    true,
+    0
+   ],
+   [
+    "DA_VIPAccessPlusPlus",
+    "Blind Box",
+    true,
+    0
+   ],
+   [
+    "DA_VIPAccessII",
+    "Blind Box II",
+    true,
+    0
+   ],
+   [
+    "DA_VIPAccessIIPlus",
+    "Blind Box II",
+    true,
+    0
+   ]
+  ],
+  "DA_StatsOnSt": [
+   [
+    "DA_StatsOnStats",
+    "Stats On Stats",
+    true,
+    0
+   ],
+   [
+    "DA_StatsOnStatsII",
+    "Stats On Stats II",
+    true,
+    0
+   ]
+  ],
+  "DA_ArmorStan": [
+   [
+    "DA_ArmorStand",
+    "Armor Stand",
+    true,
+    0
+   ]
+  ],
+  "DA_Steamroll": [
+   [
+    "DA_Steamroll",
+    "Keeping Tempo",
+    true,
+    0
+   ]
+  ],
+  "DA_BoosterBo": [
+   [
+    "DA_BoosterBox",
+    "Booster Box",
+    true,
+    0
+   ]
+  ],
+  "DA_Augment19": [
+   [
+    "DA_Augment19_Heartsteel_SmallSquad",
+    "Small Squad",
+    true,
+    0
+   ],
+   [
+    "DA_Augment19_Manager_StakeholderMeeting",
+    "Stakeholder Management",
+    true,
+    0
+   ],
+   [
+    "DA_Augment19_Manager_StakeholderMeetingLate",
+    "Stakeholder Management+",
+    true,
+    0
+   ],
+   [
+    "DA_Augment19_Manager_ManagementTrack",
+    "Management Track",
+    true,
+    0
+   ],
+   [
+    "DA_Augment19_Manager_ManagementTrackPlus",
+    "Management Track+",
+    true,
+    0
+   ],
+   [
+    "DA_Augment19_Heartsteel_BigSolo",
+    "Big Solo",
+    true,
+    0
+   ]
+  ],
+  "DA_Olaf19_He": [
+   [
+    "DA_Olaf19_HeroAugment",
+    "Axe Crescendo",
+    true,
+    0
+   ]
+  ],
+  "DA_Sett19_He": [
+   [
+    "DA_Sett19_HeroAugment",
+    "Punch Line",
+    true,
+    0
+   ]
+  ],
+  "DA_ChampionA": [
+   [
+    "DA_ChampionAirdrop",
+    "Champion Airdrop",
+    true,
+    0
+   ]
+  ],
+  "DA_Pinata": [
+   [
+    "DA_Pinata",
+    "Piñata",
+    true,
+    0
+   ]
+  ],
+  "DA_Lillia19_": [
+   [
+    "DA_Lillia19_HeroAugment",
+    "Dancin' n' Prancin'",
+    true,
+    0
+   ]
+  ],
+  "DA_Classical": [
+   [
+    "DA_Classical19_CombatAugment",
+    "Immortalized in Theater",
+    true,
+    0
+   ]
+  ],
+  "DA_SubmitToT": [
+   [
+    "DA_SubmitToThePit",
+    "Submit to the Pit",
+    true,
+    0
+   ]
+  ],
+  "DA_ThreeFour": [
+   [
+    "DA_ThreeFourTime",
+    "3/4 Time",
+    true,
+    0
+   ]
+  ],
+  "DA_FourFourT": [
+   [
+    "DA_FourFourTime",
+    "4/4 Time",
+    true,
+    0
+   ]
+  ],
+  "DA_ArmedAndG": [
+   [
+    "DA_ArmedAndGenerous",
+    "Armed and Generous",
+    true,
+    0
+   ]
+  ],
+  "DA_BattleOfT": [
+   [
+    "DA_BattleOfTheBands",
+    "Battle of the Bands",
+    true,
+    0
+   ]
+  ],
+  "DA_WorldTour": [
+   [
+    "DA_WorldTour",
+    "World Tour",
+    true,
+    0
+   ]
+  ],
+  "DA_Royalties": [
+   [
+    "DA_Royalties",
+    "Royalties",
+    true,
+    0
+   ]
+  ],
+  "DA_ThatsThat": [
+   [
+    "DA_ThatsThatEspresso",
+    "Espresso",
+    true,
+    0
+   ]
+  ],
+  "DA_StarOfThe": [
+   [
+    "DA_StarOfTheShow",
+    "Star of the Show",
+    true,
+    0
+   ]
+  ],
+  "DA_Dangerous": [
+   [
+    "DA_DangerousDuet",
+    "Strange Duet",
+    true,
+    0
+   ],
+   [
+    "DA_DangerousDuetII",
+    "Strange Duet II",
+    true,
+    0
+   ],
+   [
+    "DA_DangerousDuetIII",
+    "Strange Duet III",
+    true,
+    0
+   ]
+  ],
+  "DA_Renekton1": [
+   [
+    "DA_Renekton19_HeroAugment",
+    "Lifeguard on Duty",
+    true,
+    0
+   ]
+  ],
+  "DA_Jazz19_Di": [
+   [
+    "DA_Jazz19_DigOnThis",
+    "Dig on This",
+    true,
+    0
+   ]
+  ],
+  "DA_KDA19_Sta": [
+   [
+    "DA_KDA19_StarPower",
+    "Star Power",
+    true,
+    0
+   ]
+  ],
+  "DA_KDA19_Run": [
+   [
+    "DA_KDA19_RunningWild",
+    "Running Wild",
+    true,
+    0
+   ]
+  ],
+  "DA_18_Weight": [
+   [
+    "DA_18_WeightTheWorth",
+    "Weight The Worth",
+    true,
+    0
+   ]
+  ],
+  "DA_BuildABud": [
+   [
+    "DA_BuildABud",
+    "Build A Bud",
+    true,
+    0
+   ]
+  ],
+  "DA_18_FOURci": [
+   [
+    "DA_18_FOURcing",
+    "FOURcing",
+    true,
+    0
+   ]
+  ],
+  "DA_BonusGift": [
+   [
+    "DA_BonusGiftPlus",
+    "Bonus Gifts+",
+    true,
+    0
+   ],
+   [
+    "DA_BonusGift",
+    "Bonus Gifts",
+    true,
+    0
+   ]
+  ],
+  "DA_OneTwosTh": [
+   [
+    "DA_OneTwosThree",
+    "One Twos Three",
+    true,
+    0
+   ]
+  ],
+  "DA_OneTwoFiv": [
+   [
+    "DA_OneTwoFive",
+    "One, Two, Five!",
+    true,
+    0
+   ]
+  ],
+  "DA_GoodForSo": [
+   [
+    "DA_GoodForSomethingI",
+    "Good For Something",
+    true,
+    0
+   ]
+  ],
+  "DA_DuoQueue": [
+   [
+    "DA_DuoQueue",
+    "Duo Queue",
+    true,
+    0
+   ]
+  ],
+  "DA_Branching": [
+   [
+    "DA_BranchingOutPlus",
+    "Branching Out+",
+    true,
+    0
+   ],
+   [
+    "DA_BranchingOut",
+    "Branching Out",
+    true,
+    0
+   ]
+  ],
+  "DA_AllThatSh": [
+   [
+    "DA_AllThatShimmers+",
+    "All That Shimmers+",
+    true,
+    0
+   ],
+   [
+    "DA_AllThatShimmers",
+    "All That Shimmers",
+    true,
+    0
+   ]
+  ],
+  "DA_Annie19_H": [
+   [
+    "DA_Annie19_HeroAugment",
+    "Tibbers! I Can't See the Stage",
+    true,
+    0
+   ]
+  ],
+  "DA_FighterFl": [
+   [
+    "DA_FighterFlight",
+    "Fighter Flight",
+    true,
+    0
+   ],
+   [
+    "DA_FighterFlightII",
+    "Fighter Flight II",
+    true,
+    0
+   ]
+  ],
+  "DA_Elise19_H": [
+   [
+    "DA_Elise19_HeroAugment",
+    "Bite Marks",
+    true,
+    0
+   ]
+  ],
+  "DA_ReunionSh": [
+   [
+    "DA_ReunionShowI",
+    "Reunion Show",
+    true,
+    0
+   ],
+   [
+    "DA_ReunionShowII",
+    "Reunion Show II",
+    true,
+    0
+   ]
+  ],
+  "DA_TankAppre": [
+   [
+    "DA_TankApprentice",
+    "Tank Apprentice",
+    true,
+    0
+   ]
+  ],
+  "DA_FighterAp": [
+   [
+    "DA_FighterApprentice",
+    "Fighter Apprentice",
+    true,
+    0
+   ]
+  ],
+  "DA_MarksmanA": [
+   [
+    "DA_MarksmanApprentice",
+    "Marksman Apprentice",
+    true,
+    0
+   ]
+  ],
+  "DA_CasterApp": [
+   [
+    "DA_CasterApprentice",
+    "Caster Apprentice",
+    true,
+    0
+   ]
+  ],
+  "DA_CheatCode": [
+   [
+    "DA_CheatCode",
+    "Cheat Code",
+    true,
+    0
+   ],
+   [
+    "DA_CheatCodeGold",
+    "Cheat Code II",
+    true,
+    0
+   ],
+   [
+    "DA_CheatCodePrismatic",
+    "Cheat Code III",
+    true,
+    0
+   ]
+  ],
+  "DA_Kennen19_": [
+   [
+    "DA_Kennen19_HeroAugment",
+    "He's Electric",
+    true,
+    0
+   ]
+  ],
+  "DA_GoodFOURt": [
+   [
+    "DA_GoodFOURtune",
+    "Good FOURtune",
+    true,
+    0
+   ]
+  ],
+  "DA_Omelas": [
+   [
+    "DA_Omelas",
+    "Sacrificial Dummy",
+    true,
+    0
+   ]
+  ],
+  "DA_Knowledge": [
+   [
+    "DA_KnowledgeDownload",
+    "Knowledge Download",
+    true,
+    0
+   ]
+  ],
+  "DA_BundleOSh": [
+   [
+    "DA_BundleOShrooms",
+    "Bundle o' Shrooms",
+    true,
+    0
+   ]
+  ],
+  "DA_TheDrop": [
+   [
+    "DA_TheDrop",
+    "The Drop",
+    true,
+    0
+   ]
+  ],
+  "DA_TheDropGo": [
+   [
+    "DA_TheDropGold",
+    "The Drop II",
+    true,
+    0
+   ]
+  ],
+  "DA_ThreeStep": [
+   [
+    "DA_ThreeStepsAhead",
+    "Three Steps Ahead",
+    true,
+    0
+   ]
+  ],
+  "DA_ZZRotAugm": [
+   [
+    "DA_ZZRotAugment",
+    "Zz'Rot Portal",
+    true,
+    0
+   ]
+  ],
+  "DA_BigGrabBa": [
+   [
+    "DA_BigGrabBag",
+    "Big Grab Bag",
+    true,
+    0
+   ]
+  ],
+  "DA_JeweledLo": [
+   [
+    "DA_JeweledLotus_I",
+    "Jeweled Lotus",
+    true,
+    0
+   ],
+   [
+    "DA_JeweledLotus_II",
+    "Jeweled Lotus II",
+    true,
+    0
+   ]
+  ],
+  "DA_19_Hundre": [
+   [
+    "DA_19_HundredPercentChanceOfSlay",
+    "100% Chance of Slay",
+    true,
+    0
+   ]
+  ],
+  "DA_NPE_GoldA": [
+   [
+    "DA_NPE_GoldAug1",
+    "Lategame Champions",
+    true,
+    0
+   ],
+   [
+    "DA_NPE_GoldAug2",
+    "Lategame Items",
+    true,
+    0
+   ],
+   [
+    "DA_NPE_GoldAug3",
+    "Lategame Gold",
+    true,
+    0
+   ]
+  ],
+  "DA_NPE_Inter": [
+   [
+    "DA_NPE_InterestAug1",
+    "Saving for Champs",
+    true,
+    0
+   ],
+   [
+    "DA_NPE_InterestAug2",
+    "Saving for Items",
+    true,
+    0
+   ],
+   [
+    "DA_NPE_InterestAug3",
+    "Saving for Gold",
+    true,
+    0
+   ]
+  ],
+  "DA_18_Emblem": [
+   [
+    "DA_18_EmblemBlackthorn",
+    "Blackthorn Emblem",
+    true,
+    2
+   ],
+   [
+    "DA_18_EmblemBrawler",
+    "Brawler Emblem",
+    true,
+    2
+   ],
+   [
+    "DA_18_EmblemCoven",
+    "Coven Emblem",
+    true,
+    0
+   ],
+   [
+    "DA_18_EmblemDefender",
+    "Defender Emblem",
+    true,
+    0
+   ],
+   [
+    "DA_18_EmblemElderwood",
+    "Elderwood Emblem",
+    true,
+    2
+   ],
+   [
+    "DA_18_EmblemExecutioner",
+    "Executioner Emblem",
+    true,
+    2
+   ],
+   [
+    "DA_18_EmblemFae",
+    "Fae Emblem",
+    true,
+    2
+   ],
+   [
+    "DA_18_EmblemHunter",
+    "Hunter Emblem",
+    true,
+    2
+   ],
+   [
+    "DA_18_EmblemInferno",
+    "Inferno Emblem",
+    true,
+    2
+   ],
+   [
+    "DA_18_EmblemInvoker",
+    "Invoker Emblem",
+    true,
+    2
+   ],
+   [
+    "DA_18_EmblemLunar",
+    "Lunar Emblem",
+    true,
+    2
+   ],
+   [
+    "DA_18_EmblemRapidfire",
+    "Rapidfire Emblem",
+    true,
+    2
+   ]
+  ],
+  "DA_HealthBoo": [
+   [
+    "DA_HealthBooster18",
+    "Health Booster",
+    true,
+    0
+   ]
+  ],
+  "DA_AttackBoo": [
+   [
+    "DA_AttackBooster18",
+    "Attack Damage Booster",
+    true,
+    0
+   ]
+  ],
+  "DA_AbilityBo": [
+   [
+    "DA_AbilityBooster18",
+    "Ability Power Booster",
+    true,
+    0
+   ]
+  ],
+  "DA_SpeedBoos": [
+   [
+    "DA_SpeedBooster18",
+    "Attack Speed Booster",
+    true,
+    0
+   ]
+  ],
+  "DA_ArmorMRBo": [
+   [
+    "DA_ArmorMRBooster18",
+    "Armor and Magic Resist Booster",
+    true,
+    0
+   ]
+  ],
+  "DA_ManaRegen": [
+   [
+    "DA_ManaRegenBooster18",
+    "Mana Regen Booster",
+    true,
+    0
+   ]
+  ],
+  "DA_BlastPoti": [
+   [
+    "DA_BlastPotion18",
+    "Blast Potion",
+    true,
+    0
+   ],
+   [
+    "DA_BlastPotion18_Radiant",
+    "Radiant Blast Potion",
+    true,
+    0
+   ],
+   [
+    "DA_BlastPotion18_Upgrade_Charm",
+    "Blast Potion",
+    true,
+    0
+   ],
+   [
+    "DA_BlastPotion18_Charm",
+    "Blast Potion",
+    true,
+    0
+   ]
+  ],
+  "DA_HealthPot": [
+   [
+    "DA_HealthPotion18",
+    "Health Potion",
+    true,
+    0
+   ],
+   [
+    "DA_HealthPotion18_Radiant",
+    "Radiant Health Potion",
+    true,
+    0
+   ],
+   [
+    "DA_HealthPotion18_Upgrade_Charm",
+    "Health Potion",
+    true,
+    0
+   ],
+   [
+    "DA_HealthPotion18_Charm",
+    "Health Potion",
+    true,
+    0
+   ]
+  ],
+  "DA_ManaPotio": [
+   [
+    "DA_ManaPotion18",
+    "Mana Potion",
+    true,
+    0
+   ],
+   [
+    "DA_ManaPotion18_Radiant",
+    "Radiant Mana Potion",
+    true,
+    0
+   ],
+   [
+    "DA_ManaPotion18_Upgrade_Charm",
+    "Mana Potion",
+    true,
+    0
+   ],
+   [
+    "DA_ManaPotion18_Charm",
+    "Mana Potion",
+    true,
+    0
+   ]
+  ],
+  "DA_Malicious": [
+   [
+    "DA_MaliciousMonetization",
+    "Malicious Monetization",
+    true,
+    0
+   ]
+  ],
+  "DA_Explosive": [
+   [
+    "DA_ExplosiveGrowth",
+    "Explosive Growth",
+    true,
+    0
+   ],
+   [
+    "DA_ExplosiveGrowthPlus",
+    "Explosive Growth+",
+    true,
+    0
+   ]
+  ],
+  "DA_Coronatio": [
+   [
+    "DA_Coronation",
+    "Coronation",
+    true,
+    0
+   ]
+  ],
+  "DA_Clockwork": [
+   [
+    "DA_ClockworkAccelerator",
+    "Clockwork Accelerator",
+    true,
+    0
+   ]
+  ],
+  "DA_HardCommi": [
+   [
+    "DA_HardCommit",
+    "Hard Commit",
+    true,
+    0
+   ]
+  ],
+  "DA_Challenge": [
+   [
+    "DA_ChallengersGrace",
+    "Challenger's Grace",
+    true,
+    0
+   ]
+  ],
+  "DA_GoingLong": [
+   [
+    "DA_GoingLong",
+    "Going Long",
+    true,
+    0
+   ]
+  ],
+  "DA_LoadedDic": [
+   [
+    "DA_LoadedDice",
+    "Loaded Dice",
+    true,
+    0
+   ]
+  ],
   "TFT13_TeamupAugment_": [
    [
     "TFT13_TeamupAugment_Reunion",
@@ -4280,80 +8415,6 @@
     0
    ]
   ],
-  "TFT_Consumable_": [
-   [
-    "TFT_Consumable_ChampionDuplicator_I",
-    "Tiny Champion Duplicator",
-    true,
-    0
-   ],
-   [
-    "TFT_Consumable_ShadowTransformer",
-    "Shadow Transformer",
-    true,
-    0
-   ],
-   [
-    "TFT_Consumable_ItemRemover_UsesLeft8",
-    "Magnetic Remover <rules>(8 uses left!)</rules>",
-    true,
-    0
-   ],
-   [
-    "TFT_Consumable_ItemRemover_UsesLeft9",
-    "Magnetic Remover <rules>(9 uses left!)</rules>",
-    true,
-    0
-   ],
-   [
-    "TFT_Consumable_ItemReroller",
-    "Reforger",
-    true,
-    0
-   ],
-   [
-    "TFT_Consumable_ItemRemover_UsesLeft2",
-    "Magnetic Remover <rules>(2 uses left!)</rules>",
-    true,
-    0
-   ],
-   [
-    "TFT_Consumable_ItemReroller_UsesLeft10",
-    "Reforger <rules>(10 uses left!)</rules>",
-    true,
-    0
-   ],
-   [
-    "TFT_Consumable_ItemRemover_UsesLeft3",
-    "Magnetic Remover <rules>(3 uses left!)</rules>",
-    true,
-    0
-   ],
-   [
-    "TFT_Consumable_ItemRemover_UsesLeft4",
-    "Magnetic Remover <rules>(4 uses left!)</rules>",
-    true,
-    0
-   ],
-   [
-    "TFT_Consumable_ItemRemover_UsesLeft5",
-    "Magnetic Remover <rules>(5 uses left!)</rules>",
-    true,
-    0
-   ],
-   [
-    "TFT_Consumable_ItemRemover_UsesLeft6",
-    "Magnetic Remover <rules>(6 uses left!)</rules>",
-    true,
-    0
-   ],
-   [
-    "TFT_Consumable_ItemRemover_UsesLeft7",
-    "Magnetic Remover <rules>(7 uses left!)</rules>",
-    true,
-    0
-   ]
-  ],
   "TFT17_SonaUnique_": [
    [
     "TFT17_SonaUnique_Consumable_GoldOnKill",
@@ -7386,32 +11447,6 @@
     0
    ]
   ],
-  "DA_ManaPotio": [
-   [
-    "DA_ManaPotion18_Upgrade_Charm",
-    "Mana Potion",
-    true,
-    0
-   ],
-   [
-    "DA_ManaPotion18_Charm",
-    "Mana Potion",
-    true,
-    0
-   ],
-   [
-    "DA_ManaPotion18_Radiant",
-    "Radiant Mana Potion",
-    true,
-    0
-   ],
-   [
-    "DA_ManaPotion18",
-    "Mana Potion",
-    true,
-    0
-   ]
-  ],
   "DA_PhantomGl": [
    [
     "DA_PhantomGloves18",
@@ -8030,32 +12065,6 @@
     0
    ]
   ],
-  "DA_BlastPoti": [
-   [
-    "DA_BlastPotion18_Upgrade_Charm",
-    "Blast Potion",
-    true,
-    0
-   ],
-   [
-    "DA_BlastPotion18_Charm",
-    "Blast Potion",
-    true,
-    0
-   ],
-   [
-    "DA_BlastPotion18",
-    "Blast Potion",
-    true,
-    0
-   ],
-   [
-    "DA_BlastPotion18_Radiant",
-    "Radiant Blast Potion",
-    true,
-    0
-   ]
-  ],
   "DA_Barter18_": [
    [
     "DA_Barter18_Upgrade",
@@ -8158,32 +12167,6 @@
    [
     "DA_NaturesAlly18",
     "Nature's Ally",
-    true,
-    0
-   ]
-  ],
-  "DA_HealthPot": [
-   [
-    "DA_HealthPotion18_Upgrade_Charm",
-    "Health Potion",
-    true,
-    0
-   ],
-   [
-    "DA_HealthPotion18_Charm",
-    "Health Potion",
-    true,
-    0
-   ],
-   [
-    "DA_HealthPotion18_Radiant",
-    "Radiant Health Potion",
-    true,
-    0
-   ],
-   [
-    "DA_HealthPotion18",
-    "Health Potion",
     true,
     0
    ]
@@ -8372,876 +12355,6 @@
    [
     "DA_18_AllFours",
     "All Fours",
-    true,
-    0
-   ]
-  ],
-  "DA_RedBuff": [
-   [
-    "DA_RedBuff",
-    "Red Buff",
-    true,
-    2
-   ]
-  ],
-  "DA_Evenshrou": [
-   [
-    "DA_Evenshroud",
-    "Evenshroud",
-    true,
-    2
-   ],
-   [
-    "DA_EvenshroudRadiant",
-    "Radiant Evenshroud",
-    true,
-    0
-   ]
-  ],
-  "DA_DragonsCl": [
-   [
-    "DA_DragonsClawRadiant",
-    "Radiant Dragon's Claw",
-    true,
-    0
-   ],
-   [
-    "DA_DragonsClaw",
-    "Dragon's Claw",
-    true,
-    2
-   ]
-  ],
-  "DA_SpearOfSh": [
-   [
-    "DA_SpearOfShojin",
-    "Spear of Shojin",
-    true,
-    2
-   ],
-   [
-    "DA_SpearOfShojinRadiant",
-    "Radiant Spear of Shojin",
-    true,
-    0
-   ]
-  ],
-  "DA_Component": [
-   [
-    "DA_Component_NegatronCloak",
-    "Negatron Cloak",
-    true,
-    0
-   ],
-   [
-    "DA_Component_TearOfTheGoddess",
-    "Tear Of The Goddess",
-    true,
-    0
-   ],
-   [
-    "DA_Component_BFSword",
-    "B.F. Sword",
-    true,
-    0
-   ],
-   [
-    "DA_Component_RecurveBow",
-    "Recurve Bow",
-    true,
-    0
-   ],
-   [
-    "DA_Component_GiantsBelt",
-    "Giant's Belt",
-    true,
-    0
-   ],
-   [
-    "DA_Component_SparringGloves",
-    "Sparring Gloves",
-    true,
-    0
-   ],
-   [
-    "DA_Component_NeedlesslyLargeRod",
-    "Needlessly Large Rod",
-    true,
-    0
-   ],
-   [
-    "DA_Component_Spatula",
-    "Spatula",
-    true,
-    0
-   ],
-   [
-    "DA_Component_ChainVest",
-    "Chain Vest",
-    true,
-    0
-   ],
-   [
-    "DA_Component_FryingPan",
-    "Frying Pan",
-    true,
-    0
-   ],
-   [
-    "DA_ComponentBuffet",
-    "Component Buffet",
-    true,
-    0
-   ],
-   [
-    "DA_ComponentQuest",
-    "Component Quest",
-    true,
-    0
-   ]
-  ],
-  "DA_Quicksilv": [
-   [
-    "DA_Quicksilver",
-    "Quicksilver",
-    true,
-    2
-   ],
-   [
-    "DA_QuicksilverRadiant",
-    "Radiant Quicksilver",
-    true,
-    0
-   ]
-  ],
-  "DA_Artifact_": [
-   [
-    "DA_Artifact_WitsEnd",
-    "Wit's End",
-    true,
-    0
-   ],
-   [
-    "DA_Artifact_Mittens",
-    "Mittens",
-    true,
-    0
-   ],
-   [
-    "DA_Artifact_TitanicHydra",
-    "Titanic Hydra",
-    true,
-    0
-   ],
-   [
-    "DA_Artifact_ZhonyasParadox",
-    "Zhonya's Paradox",
-    true,
-    0
-   ],
-   [
-    "DA_Artifact_VoidGauntlet",
-    "Void Gauntlet",
-    true,
-    0
-   ],
-   [
-    "DA_Artifact_LightshieldCrest",
-    "Lightshield Crest",
-    true,
-    0
-   ],
-   [
-    "DA_Artifact_LudensTempest",
-    "Luden's Tempest",
-    true,
-    0
-   ],
-   [
-    "DA_Artifact_RapidFireCannon",
-    "Rapid Firecannon",
-    true,
-    0
-   ],
-   [
-    "DA_Artifact_HellfireHatchet",
-    "Hellfire Hatchet",
-    true,
-    0
-   ],
-   [
-    "DA_Artifact_LichBane",
-    "Lich Bane",
-    true,
-    0
-   ],
-   [
-    "DA_Artifact_ForbiddenIdol",
-    "Forbidden Idol",
-    true,
-    0
-   ],
-   [
-    "DA_Artifact_Fishbones",
-    "Fishbones",
-    true,
-    0
-   ]
-  ],
-  "DA_VoidStaff": [
-   [
-    "DA_VoidStaffRadiant",
-    "Radiant Void Staff",
-    true,
-    0
-   ],
-   [
-    "DA_VoidStaff",
-    "Void Staff",
-    true,
-    2
-   ]
-  ],
-  "DA_Crownguar": [
-   [
-    "DA_CrownguardRadiant",
-    "Radiant Crownguard",
-    true,
-    0
-   ],
-   [
-    "DA_Crownguard",
-    "Crownguard",
-    true,
-    2
-   ]
-  ],
-  "DA_18_Emblem": [
-   [
-    "DA_18_EmblemVanguard",
-    "Vanguard Emblem",
-    true,
-    2
-   ],
-   [
-    "DA_18_EmblemBlackthorn",
-    "Blackthorn Emblem",
-    true,
-    2
-   ],
-   [
-    "DA_18_EmblemHunter",
-    "Hunter Emblem",
-    true,
-    2
-   ],
-   [
-    "DA_18_EmblemPrimal",
-    "Primal Emblem",
-    true,
-    2
-   ],
-   [
-    "DA_18_EmblemSlayer",
-    "Ravager Emblem",
-    true,
-    2
-   ],
-   [
-    "DA_18_EmblemDefender",
-    "Defender Emblem",
-    true,
-    0
-   ],
-   [
-    "DA_18_EmblemFloraFatalis",
-    "Flora Fatalis Emblem",
-    true,
-    0
-   ],
-   [
-    "DA_18_EmblemFae",
-    "Fae Emblem",
-    true,
-    2
-   ],
-   [
-    "DA_18_EmblemSprykin",
-    "Sprykin Emblem",
-    true,
-    2
-   ],
-   [
-    "DA_18_EmblemInvoker",
-    "Invoker Emblem",
-    true,
-    2
-   ],
-   [
-    "DA_18_EmblemBrawler",
-    "Brawler Emblem",
-    true,
-    2
-   ],
-   [
-    "DA_18_EmblemExecutioner",
-    "Executioner Emblem",
-    true,
-    2
-   ]
-  ],
-  "DA_GargoyleS": [
-   [
-    "DA_GargoyleStoneplate",
-    "Gargoyle Stoneplate",
-    true,
-    2
-   ],
-   [
-    "DA_GargoyleStoneplate_Radiant",
-    "Radiant Gargoyle Stoneplate",
-    true,
-    0
-   ]
-  ],
-  "DA_SpiritVis": [
-   [
-    "DA_SpiritVisage_Radiant",
-    "Radiant Spirit Visage",
-    true,
-    0
-   ],
-   [
-    "DA_SpiritVisage",
-    "Spirit Visage",
-    true,
-    2
-   ]
-  ],
-  "DA_KrakensFu": [
-   [
-    "DA_KrakensFury_Radiant",
-    "Radiant Kraken's Fury",
-    true,
-    0
-   ],
-   [
-    "DA_KrakensFury",
-    "Kraken's Fury",
-    true,
-    2
-   ]
-  ],
-  "DA_JeweledGa": [
-   [
-    "DA_JeweledGauntletRadiant",
-    "Radiant Jeweled Gauntlet",
-    true,
-    0
-   ],
-   [
-    "DA_JeweledGauntlet",
-    "Jeweled Gauntlet",
-    true,
-    2
-   ]
-  ],
-  "DA_NashorsTo": [
-   [
-    "DA_NashorsTooth",
-    "Nashor's Tooth",
-    true,
-    2
-   ],
-   [
-    "DA_NashorsToothRadiant",
-    "Radiant Nashor's Tooth",
-    true,
-    0
-   ]
-  ],
-  "DA_LastWhisp": [
-   [
-    "DA_LastWhisperRadiant",
-    "Radiant Last Whisper",
-    true,
-    0
-   ],
-   [
-    "DA_LastWhisper",
-    "Last Whisper",
-    true,
-    2
-   ]
-  ],
-  "DA_InfinityE": [
-   [
-    "DA_InfinityEdgeRadiant",
-    "Radiant Infinity Edge",
-    true,
-    0
-   ],
-   [
-    "DA_InfinityEdge",
-    "Infinity Edge",
-    true,
-    2
-   ]
-  ],
-  "DA_AttackBoo": [
-   [
-    "DA_AttackBooster18",
-    "Attack Damage Booster",
-    true,
-    0
-   ]
-  ],
-  "DA_ThiefsGlo": [
-   [
-    "DA_ThiefsGloves",
-    "Thief's Gloves",
-    true,
-    2
-   ],
-   [
-    "DA_ThiefsGlovesRadiant",
-    "Radiant Thief's Gloves",
-    true,
-    0
-   ]
-  ],
-  "DA_Consumabl": [
-   [
-    "DA_Consumable_ItemRemover",
-    "Item Remover",
-    true,
-    0
-   ],
-   [
-    "DA_Consumable_LesserChampionDuplicator",
-    "Lesser Champion Duplicator",
-    true,
-    0
-   ],
-   [
-    "DA_Consumable_ChampionDuplicator",
-    "Champion Duplicator",
-    true,
-    0
-   ],
-   [
-    "DA_Consumable_GoldenItemRemover",
-    "Golden Item Remover",
-    true,
-    0
-   ]
-  ],
-  "DA_Morellono": [
-   [
-    "DA_Morellonomicon",
-    "Morellonomicon",
-    true,
-    2
-   ],
-   [
-    "DA_MorellonomiconRadiant",
-    "Radiant Morellonomicon",
-    true,
-    0
-   ]
-  ],
-  "DA_Protector": [
-   [
-    "DA_ProtectorsVow",
-    "Protector's Vow",
-    true,
-    2
-   ],
-   [
-    "DA_ProtectorsVowRadiant",
-    "Radiant Protector's Vow",
-    true,
-    0
-   ]
-  ],
-  "DA_WarmogsAr": [
-   [
-    "DA_WarmogsArmor",
-    "Warmog's Armor",
-    true,
-    2
-   ],
-   [
-    "DA_WarmogsArmorRadiant",
-    "Radiant Warmog's Armor",
-    true,
-    0
-   ]
-  ],
-  "DA_SteraksGa": [
-   [
-    "DA_SteraksGageRadiant",
-    "Radiant Sterak's Gage",
-    true,
-    0
-   ],
-   [
-    "DA_SteraksGage",
-    "Sterak's Gage",
-    true,
-    2
-   ]
-  ],
-  "DA_EdgeOfNig": [
-   [
-    "DA_EdgeOfNight",
-    "Edge of Night",
-    true,
-    2
-   ],
-   [
-    "DA_EdgeOfNightRadiant",
-    "Radiant Edge of Night",
-    true,
-    0
-   ]
-  ],
-  "DA_TitansRes": [
-   [
-    "DA_TitansResolve",
-    "Titan's Resolve",
-    true,
-    2
-   ],
-   [
-    "DA_TitansResolve_Radiant",
-    "Radiant Titan's Resolve",
-    true,
-    0
-   ]
-  ],
-  "DA_SpeedBoos": [
-   [
-    "DA_SpeedBooster18",
-    "Attack Speed Booster",
-    true,
-    0
-   ]
-  ],
-  "DA_RabadonsD": [
-   [
-    "DA_RabadonsDeathcap_Radiant",
-    "Radiant Rabadon's Deathcap",
-    true,
-    0
-   ],
-   [
-    "DA_RabadonsDeathcap",
-    "Rabadon's Deathcap",
-    true,
-    2
-   ]
-  ],
-  "DA_Bloodthir": [
-   [
-    "DA_BloodthirsterRadiant",
-    "Radiant Bloodthirster",
-    true,
-    0
-   ],
-   [
-    "DA_Bloodthirster",
-    "Bloodthirster",
-    true,
-    2
-   ]
-  ],
-  "DA_HealthBoo": [
-   [
-    "DA_HealthBooster18",
-    "Health Booster",
-    true,
-    0
-   ]
-  ],
-  "DA_Archangel": [
-   [
-    "DA_ArchangelsStaffRadiant",
-    "Radiant Archangel's Staff",
-    true,
-    0
-   ],
-   [
-    "DA_ArchangelsStaff",
-    "Archangel's Staff",
-    true,
-    2
-   ]
-  ],
-  "DA_Deathblad": [
-   [
-    "DA_DeathbladeRadiant",
-    "Radiant Deathblade",
-    true,
-    0
-   ],
-   [
-    "DA_Deathblade",
-    "Deathblade",
-    true,
-    2
-   ]
-  ],
-  "DA_Tactician": [
-   [
-    "DA_TacticiansCape",
-    "Tactician's Cape",
-    true,
-    2
-   ],
-   [
-    "DA_TacticiansCrown",
-    "Tacticians Crown",
-    true,
-    2
-   ],
-   [
-    "DA_TacticiansShield",
-    "Tacticians Shield",
-    true,
-    2
-   ],
-   [
-    "DA_TacticiansKitchen",
-    "Tactician's Kitchen",
-    true,
-    0
-   ]
-  ],
-  "DA_HextechGu": [
-   [
-    "DA_HextechGunblade",
-    "Hextech Gunblade",
-    true,
-    2
-   ],
-   [
-    "DA_HextechGunbladeRadiant",
-    "Radiant Hextech Gunblade",
-    true,
-    0
-   ]
-  ],
-  "DA_HandOfJus": [
-   [
-    "DA_HandOfJustice",
-    "Hand Of Justice",
-    true,
-    2
-   ],
-   [
-    "DA_HandOfJusticeRadiant",
-    "Radiant Hand of Justice",
-    true,
-    0
-   ]
-  ],
-  "DA_RadiantLu": [
-   [
-    "DA_RadiantLuckyItemChest",
-    "Radiant Lucky Item Chest",
-    true,
-    0
-   ]
-  ],
-  "DA_AbilityBo": [
-   [
-    "DA_AbilityBooster18",
-    "Ability Power Booster",
-    true,
-    0
-   ]
-  ],
-  "DA_GiantSlay": [
-   [
-    "DA_GiantSlayer_Radiant",
-    "Radiant Giant Slayer",
-    true,
-    0
-   ],
-   [
-    "DA_GiantSlayer",
-    "Giant Slayer",
-    true,
-    2
-   ]
-  ],
-  "DA_StrikersF": [
-   [
-    "DA_StrikersFlail",
-    "Striker's Flail",
-    true,
-    2
-   ],
-   [
-    "DA_StrikersFlailRadiant",
-    "Radiant Striker's Flail",
-    true,
-    0
-   ]
-  ],
-  "DA_Steadfast": [
-   [
-    "DA_SteadfastHeart",
-    "Steadfast Heart",
-    true,
-    2
-   ],
-   [
-    "DA_SteadfastHeartRadiant",
-    "Radiant Steadfast Heart",
-    true,
-    0
-   ]
-  ],
-  "DA_Masterwor": [
-   [
-    "DA_MasterworkUpgrade",
-    "Masterwork Upgrade",
-    true,
-    0
-   ]
-  ],
-  "DA_GuinsoosR": [
-   [
-    "DA_GuinsoosRageblade",
-    "Guinsoo's Rageblade",
-    true,
-    2
-   ],
-   [
-    "DA_GuinsoosRagebladeRadiant",
-    "Radiant Guinsoo's Rageblade",
-    true,
-    0
-   ]
-  ],
-  "DA_LuckyItem": [
-   [
-    "DA_LuckyItemChest",
-    "Lucky Item Chest",
-    true,
-    0
-   ]
-  ],
-  "DA_IonicSpar": [
-   [
-    "DA_IonicSparkRadiant",
-    "Radiant Ionic Spark",
-    true,
-    0
-   ],
-   [
-    "DA_IonicSpark",
-    "Ionic Spark",
-    true,
-    2
-   ]
-  ],
-  "DA_BlueBuffR": [
-   [
-    "DA_BlueBuffRadiant",
-    "Radiant Blue Buff",
-    true,
-    0
-   ]
-  ],
-  "DA_Reforger": [
-   [
-    "DA_Reforger",
-    "Reforger",
-    true,
-    0
-   ]
-  ],
-  "DA_SunfireCa": [
-   [
-    "DA_SunfireCape_Radiant",
-    "Radiant Sunfire Cape",
-    true,
-    0
-   ],
-   [
-    "DA_SunfireCape",
-    "Sunfire Cape",
-    true,
-    2
-   ]
-  ],
-  "DA_RedBuffRa": [
-   [
-    "DA_RedBuffRadiant",
-    "Radiant Red Buff",
-    true,
-    0
-   ]
-  ],
-  "DA_ManaRegen": [
-   [
-    "DA_ManaRegenBooster18",
-    "Mana Regen Booster",
-    true,
-    0
-   ]
-  ],
-  "DA_AdaptiveH": [
-   [
-    "DA_AdaptiveHelm_Radiant",
-    "Radiant Adaptive Helm",
-    true,
-    0
-   ],
-   [
-    "DA_AdaptiveHelm",
-    "Adaptive Helm",
-    true,
-    2
-   ]
-  ],
-  "DA_ArmorMRBo": [
-   [
-    "DA_ArmorMRBooster18",
-    "Armor and Magic Resist Booster",
-    true,
-    0
-   ]
-  ],
-  "DA_BrambleVe": [
-   [
-    "DA_BrambleVest",
-    "Bramble Vest",
-    true,
-    2
-   ],
-   [
-    "DA_BrambleVestRadiant",
-    "Radiant Bramble Vest",
-    true,
-    0
-   ]
-  ],
-  "DA_BlueBuff": [
-   [
-    "DA_BlueBuff",
-    "Blue Buff",
-    true,
-    2
-   ]
-  ],
-  "DA_Item_Arti": [
-   [
-    "DA_Item_Artifact_TalismanOfAscension",
-    "Talisman of Ascension",
     true,
     0
    ]
@@ -9620,92 +12733,10 @@
     0
    ]
   ],
-  "DA_FocusedFi": [
-   [
-    "DA_FocusedFire",
-    "Focused Fire",
-    true,
-    0
-   ]
-  ],
-  "DA_Kingslaye": [
-   [
-    "DA_Kingslayer",
-    "Kingslayer",
-    true,
-    0
-   ]
-  ],
   "DA_18_Riftbe": [
    [
     "DA_18_RiftbeastTraitAugment",
     "Omega Riftbeast",
-    true,
-    0
-   ]
-  ],
-  "DA_Min_Max": [
-   [
-    "DA_Min_Max",
-    "Min-Max",
-    true,
-    0
-   ]
-  ],
-  "DA_BoosterPa": [
-   [
-    "DA_BoosterPack",
-    "Booster Pack",
-    true,
-    0
-   ],
-   [
-    "DA_BoosterPackPlus",
-    "Booster Pack+",
-    true,
-    0
-   ],
-   [
-    "DA_BoosterPackPlusPlus",
-    "Booster Pack++",
-    true,
-    0
-   ]
-  ],
-  "DA_Makeshift": [
-   [
-    "DA_MakeshiftArmorI",
-    "Makeshift Armor I",
-    true,
-    0
-   ],
-   [
-    "DA_MakeshiftArmorII",
-    "Makeshift Armor II",
-    true,
-    0
-   ]
-  ],
-  "DA_PartialAs": [
-   [
-    "DA_PartialAscension",
-    "Partial Ascension",
-    true,
-    0
-   ]
-  ],
-  "DA_Coronatio": [
-   [
-    "DA_Coronation",
-    "Coronation",
-    true,
-    0
-   ]
-  ],
-  "DA_ShoppingS": [
-   [
-    "DA_ShoppingSpree",
-    "Shopping Spree",
     true,
     0
    ]
@@ -9718,118 +12749,10 @@
     0
    ]
   ],
-  "DA_HoldTheLi": [
-   [
-    "DA_HoldTheLine",
-    "Hold the Line",
-    true,
-    0
-   ]
-  ],
-  "DA_GroupHugI": [
-   [
-    "DA_GroupHugI",
-    "Group Hug I",
-    true,
-    0
-   ],
-   [
-    "DA_GroupHugII",
-    "Group Hug II",
-    true,
-    0
-   ]
-  ],
-  "DA_TradeSect": [
-   [
-    "DA_TradeSector",
-    "Trade Sector",
-    true,
-    0
-   ],
-   [
-    "DA_TradeSectorPlus",
-    "Trade Sector+",
-    true,
-    0
-   ]
-  ],
-  "DA_WovenMagi": [
-   [
-    "DA_WovenMagic",
-    "Woven Magic",
-    true,
-    0
-   ]
-  ],
-  "DA_MagicRoll": [
-   [
-    "DA_MagicRoll",
-    "Magic Roll",
-    true,
-    0
-   ]
-  ],
-  "DA_HedgeFund": [
-   [
-    "DA_HedgeFund",
-    "Hedge Fund",
-    true,
-    0
-   ]
-  ],
-  "DA_SpeedyDou": [
-   [
-    "DA_SpeedyDoubleKill",
-    "Speedy Double Kill",
-    true,
-    0
-   ]
-  ],
-  "DA_BuildABud": [
-   [
-    "DA_BuildABud",
-    "Build A Bud",
-    true,
-    0
-   ]
-  ],
-  "DA_EarlyLear": [
-   [
-    "DA_EarlyLearnings",
-    "Early Learnings",
-    true,
-    0
-   ]
-  ],
   "DA_18_Careta": [
    [
     "DA_18_CaretakersAlly",
     "Caretaker's Ally",
-    true,
-    0
-   ]
-  ],
-  "DA_WeStickTo": [
-   [
-    "DA_WeStickTogether",
-    "We Stick Together",
-    true,
-    0
-   ]
-  ],
-  "DA_Ascension": [
-   [
-    "DA_Ascension",
-    "Ascension",
-    true,
-    0
-   ]
-  ],
-  "DA_LevelUp": [
-   [
-    "DA_LevelUp",
-    "Level Up!",
     true,
     0
    ]
@@ -9842,124 +12765,10 @@
     0
    ]
   ],
-  "DA_ChampDeli": [
-   [
-    "DA_ChampDeliveryPlusPlus",
-    "Champ Delivery++",
-    true,
-    0
-   ],
-   [
-    "DA_ChampDelivery",
-    "Champ Delivery",
-    true,
-    0
-   ],
-   [
-    "DA_ChampDeliveryPlus",
-    "Champ Delivery+",
-    true,
-    0
-   ]
-  ],
-  "DA_GoingLong": [
-   [
-    "DA_GoingLong",
-    "Going Long",
-    true,
-    0
-   ]
-  ],
-  "DA_GoldDesti": [
-   [
-    "DA_GoldDestinyPlus",
-    "Gold Destiny+",
-    true,
-    0
-   ],
-   [
-    "DA_GoldDestiny",
-    "Gold Destiny",
-    true,
-    0
-   ]
-  ],
-  "DA_BuriedTre": [
-   [
-    "DA_BuriedTreasuresIII",
-    "Buried Treasures III",
-    true,
-    0
-   ]
-  ],
-  "DA_Cyberneti": [
-   [
-    "DA_CyberneticUplink_Gold",
-    "Cybernetic Uplink",
-    true,
-    0
-   ],
-   [
-    "DA_CyberneticImplants_Gold",
-    "Cybernetic Implants",
-    true,
-    0
-   ]
-  ],
-  "DA_SalvageBi": [
-   [
-    "DA_SalvageBin",
-    "Salvage Bin",
-    true,
-    0
-   ],
-   [
-    "DA_SalvageBinPlus",
-    "Salvage Bin+",
-    true,
-    0
-   ]
-  ],
-  "DA_Construct": [
-   [
-    "DA_ConstructACompanion",
-    "Construct a Companion",
-    true,
-    0
-   ]
-  ],
-  "DA_Spreading": [
-   [
-    "DA_SpreadingRootsPlus",
-    "Spreading Roots+",
-    true,
-    0
-   ],
-   [
-    "DA_SpreadingRoots",
-    "Spreading Roots",
-    true,
-    0
-   ]
-  ],
   "DA_Retributi": [
    [
     "DA_Retribution",
     "Retribution",
-    true,
-    0
-   ]
-  ],
-  "DA_BonusGift": [
-   [
-    "DA_BonusGiftPlus",
-    "Bonus Gifts+",
-    true,
-    0
-   ],
-   [
-    "DA_BonusGift",
-    "Bonus Gifts",
     true,
     0
    ]
@@ -9978,28 +12787,6 @@
     0
    ]
   ],
-  "DA_SwordOver": [
-   [
-    "DA_SwordOverflow",
-    "Sword Overflow",
-    true,
-    0
-   ]
-  ],
-  "DA_AdvancedL": [
-   [
-    "DA_AdvancedLoanPlus",
-    "Advanced Loan+",
-    true,
-    0
-   ],
-   [
-    "DA_AdvancedLoan",
-    "Advanced Loan",
-    true,
-    0
-   ]
-  ],
   "DA_BronzeFor": [
    [
     "DA_BronzeForLifeII",
@@ -10010,80 +12797,6 @@
    [
     "DA_BronzeForLifeI",
     "Bronze For Life I",
-    true,
-    0
-   ]
-  ],
-  "DA_Branching": [
-   [
-    "DA_BranchingOut",
-    "Branching Out",
-    true,
-    0
-   ],
-   [
-    "DA_BranchingOutPlus",
-    "Branching Out+",
-    true,
-    0
-   ]
-  ],
-  "DA_Investmen": [
-   [
-    "DA_InvestmentStrategy",
-    "Investment Strategy II",
-    true,
-    0
-   ],
-   [
-    "DA_InvestmentStrategyI",
-    "Investment Strategy I",
-    true,
-    0
-   ]
-  ],
-  "DA_BeltOverf": [
-   [
-    "DA_BeltOverflow",
-    "Belt Overflow",
-    true,
-    0
-   ]
-  ],
-  "DA_LuckyGlov": [
-   [
-    "DA_LuckyGloves",
-    "Lucky Gloves",
-    true,
-    0
-   ],
-   [
-    "DA_LuckyGlovesPlus",
-    "Lucky Gloves+",
-    true,
-    0
-   ]
-  ],
-  "DA_TimeSkip": [
-   [
-    "DA_TimeSkip",
-    "Time Skip",
-    true,
-    0
-   ]
-  ],
-  "DA_EpicRolld": [
-   [
-    "DA_EpicRolldown",
-    "Epic Rolldown",
-    true,
-    0
-   ]
-  ],
-  "DA_UrfsGrabB": [
-   [
-    "DA_UrfsGrabBag",
-    "Urf's Grab Bag",
     true,
     0
    ]
@@ -10102,14 +12815,6 @@
     0
    ]
   ],
-  "DA_TeamBuild": [
-   [
-    "DA_TeamBuilding",
-    "Team Building",
-    true,
-    0
-   ]
-  ],
   "DA_KnowYourE": [
    [
     "DA_KnowYourEnemy",
@@ -10118,136 +12823,10 @@
     0
    ]
   ],
-  "DA_GlassCann": [
-   [
-    "DA_GlassCannon_Gold",
-    "Glass Cannon II",
-    true,
-    0
-   ],
-   [
-    "DA_GlassCannon_Silver",
-    "Glass Cannon I",
-    true,
-    0
-   ]
-  ],
-  "DA_InvestedP": [
-   [
-    "DA_InvestedPlus",
-    "Invested+",
-    true,
-    0
-   ],
-   [
-    "DA_InvestedPlusPlus",
-    "Invested++",
-    true,
-    0
-   ]
-  ],
-  "DA_CapitalGa": [
-   [
-    "DA_CapitalGainsII",
-    "Capital Gains II",
-    true,
-    0
-   ],
-   [
-    "DA_CapitalGainsI",
-    "Capital Gains I",
-    true,
-    0
-   ]
-  ],
-  "DA_UpwardMob": [
-   [
-    "DA_UpwardMobility",
-    "Upward Mobility",
-    true,
-    0
-   ]
-  ],
-  "DA_Corrosion": [
-   [
-    "DA_Corrosion",
-    "Corrosion",
-    true,
-    0
-   ]
-  ],
-  "DA_LoadedDic": [
-   [
-    "DA_LoadedDice",
-    "Loaded Dice",
-    true,
-    0
-   ]
-  ],
-  "DA_SoloPlate": [
-   [
-    "DA_SoloPlate",
-    "Solo Plate",
-    true,
-    0
-   ]
-  ],
-  "DA_Swordsmit": [
-   [
-    "DA_Swordsmith",
-    "Swordsmith",
-    true,
-    0
-   ]
-  ],
   "DA_Blackthor": [
    [
     "DA_BlackthornTraitAugment",
     "Item Extraction",
-    true,
-    0
-   ]
-  ],
-  "DA_Pilfer": [
-   [
-    "DA_Pilfer",
-    "Pilfer",
-    true,
-    0
-   ]
-  ],
-  "DA_18_FOURci": [
-   [
-    "DA_18_FOURcing",
-    "FOURcing",
-    true,
-    0
-   ]
-  ],
-  "DA_MissedCon": [
-   [
-    "DA_MissedConnections",
-    "Missed Connections",
-    true,
-    0
-   ]
-  ],
-  "DA_Prismatic": [
-   [
-    "DA_PrismaticTicket",
-    "Prismatic Ticket",
-    true,
-    0
-   ],
-   [
-    "DA_PrismaticDestiny",
-    "Prismatic Destiny",
-    true,
-    0
-   ],
-   [
-    "DA_PrismaticDestinyPlus",
-    "Prismatic Destiny+",
     true,
     0
    ]
@@ -10278,224 +12857,10 @@
     0
    ]
   ],
-  "DA_Verticali": [
-   [
-    "DA_VerticalityI",
-    "Verticality I",
-    true,
-    0
-   ],
-   [
-    "DA_VerticalityII",
-    "Verticality II",
-    true,
-    0
-   ],
-   [
-    "DA_VerticalityIII",
-    "Verticality III",
-    true,
-    0
-   ]
-  ],
-  "DA_WorththeW": [
-   [
-    "DA_WorththeWaitII",
-    "Worth the Wait II",
-    true,
-    0
-   ],
-   [
-    "DA_WorththeWait",
-    "Worth the Wait",
-    true,
-    0
-   ]
-  ],
-  "DA_RollingFo": [
-   [
-    "DA_RollingForDays",
-    "Rolling For Days",
-    true,
-    0
-   ]
-  ],
-  "DA_BoxingLes": [
-   [
-    "DA_BoxingLessons",
-    "Boxing Lessons",
-    true,
-    0
-   ]
-  ],
-  "DA_Electroch": [
-   [
-    "DA_ElectrochargeI",
-    "Electrocharge I",
-    true,
-    0
-   ],
-   [
-    "DA_ElectrochargeII",
-    "Electrocharge II",
-    true,
-    0
-   ]
-  ],
-  "DA_PandorasI": [
-   [
-    "DA_PandorasItemsIIPlusPlus",
-    "Pandora's Items II++",
-    true,
-    0
-   ],
-   [
-    "DA_PandorasItemsI",
-    "Pandora's Items I",
-    true,
-    0
-   ],
-   [
-    "DA_PandorasItemsIII",
-    "Pandora's Items III",
-    true,
-    0
-   ],
-   [
-    "DA_PandorasItemsIIMinus",
-    "Pandora's Items II",
-    true,
-    0
-   ],
-   [
-    "DA_PandorasItemsIIPlus",
-    "Pandora's Items II+",
-    true,
-    0
-   ]
-  ],
-  "DA_TheTraitT": [
-   [
-    "DA_TheTraitTreePlus",
-    "The Trait Tree+",
-    true,
-    0
-   ],
-   [
-    "DA_TheTraitTree",
-    "The Trait Tree",
-    true,
-    0
-   ]
-  ],
-  "DA_Calculate": [
-   [
-    "DA_CalculatedLoss",
-    "Calculated Loss",
-    true,
-    0
-   ]
-  ],
-  "DA_SoloLevel": [
-   [
-    "DA_SoloLeveling",
-    "Solo Leveling",
-    true,
-    0
-   ]
-  ],
-  "DA_LatentFor": [
-   [
-    "DA_LatentForge",
-    "Latent Forge",
-    true,
-    0
-   ]
-  ],
-  "DA_SlightlyM": [
-   [
-    "DA_SlightlyMagicRoll",
-    "Slightly Magic Roll",
-    true,
-    0
-   ]
-  ],
-  "DA_ClearMind": [
-   [
-    "DA_ClearMind",
-    "Clear Mind",
-    true,
-    0
-   ]
-  ],
-  "DA_Slammin": [
-   [
-    "DA_Slammin",
-    "Slammin'",
-    true,
-    0
-   ]
-  ],
-  "DA_LivingFor": [
-   [
-    "DA_LivingForge",
-    "Living Forge",
-    true,
-    0
-   ]
-  ],
-  "DA_Cognitive": [
-   [
-    "DA_CognitiveOverload",
-    "Cognitive Overload",
-    true,
-    0
-   ],
-   [
-    "DA_CognitiveTaxPlus",
-    "Cognitive Tax+",
-    true,
-    0
-   ],
-   [
-    "DA_CognitiveTax",
-    "Cognitive Tax",
-    true,
-    0
-   ]
-  ],
   "DA_18_FloraF": [
    [
     "DA_18_FloraFatalisAugment",
     "Consuming Flora",
-    true,
-    0
-   ]
-  ],
-  "DA_GoldenGam": [
-   [
-    "DA_GoldenGamblePlus",
-    "Golden Gamble+",
-    true,
-    0
-   ],
-   [
-    "DA_GoldenGamble",
-    "Golden Gamble",
-    true,
-    0
-   ],
-   [
-    "DA_GoldenGamblePlusPlus",
-    "Golden Gamble++",
-    true,
-    0
-   ]
-  ],
-  "DA_Malicious": [
-   [
-    "DA_MaliciousMonetization",
-    "Malicious Monetization",
     true,
     0
    ]
@@ -10514,198 +12879,10 @@
     0
    ]
   ],
-  "DA_HeroicGra": [
-   [
-    "DA_HeroicGrabBagPlus",
-    "Heroic Grab Bag+",
-    true,
-    0
-   ],
-   [
-    "DA_HeroicGrabBag",
-    "Heroic Grab Bag",
-    true,
-    0
-   ],
-   [
-    "DA_HeroicGrabBagPlusPlus",
-    "Heroic Grab Bag++",
-    true,
-    0
-   ]
-  ],
-  "DA_Cluttered": [
-   [
-    "DA_ClutteredMind",
-    "Cluttered Mind",
-    true,
-    0
-   ]
-  ],
-  "DA_JeweledLo": [
-   [
-    "DA_JeweledLotus_I",
-    "Jeweled Lotus I",
-    true,
-    0
-   ],
-   [
-    "DA_JeweledLotus_II",
-    "Jeweled Lotus II",
-    true,
-    0
-   ]
-  ],
-  "DA_ForgeAFri": [
-   [
-    "DA_ForgeAFriend",
-    "Forge A Friend",
-    true,
-    0
-   ]
-  ],
-  "DA_SweetTrea": [
-   [
-    "DA_SweetTreats",
-    "Sweet Treats",
-    true,
-    0
-   ]
-  ],
-  "DA_PatientSt": [
-   [
-    "DA_PatientStudy",
-    "Patient Study",
-    true,
-    0
-   ]
-  ],
   "DA_18_Rivals": [
    [
     "DA_18_RivalsAugment",
     "Unrivaled",
-    true,
-    0
-   ]
-  ],
-  "DA_ExpectedU": [
-   [
-    "DA_ExpectedUnexpectedness",
-    "Expected Unexpectedness",
-    true,
-    0
-   ]
-  ],
-  "DA_BandOfThi": [
-   [
-    "DA_BandOfThieves",
-    "Band of Thieves",
-    true,
-    0
-   ],
-   [
-    "DA_BandOfThievesII",
-    "Band of Thieves II",
-    true,
-    0
-   ],
-   [
-    "DA_BandOfThievesIIPlusPlus",
-    "Band of Thieves II++",
-    true,
-    0
-   ],
-   [
-    "DA_BandOfThievesIIPlus",
-    "Band of Thieves II+",
-    true,
-    0
-   ]
-  ],
-  "DA_ExtraBuck": [
-   [
-    "DA_ExtraBuckles",
-    "Extra Buckles",
-    true,
-    0
-   ]
-  ],
-  "DA_TonsOfSta": [
-   [
-    "DA_TonsOfStatsI",
-    "Tons of Stats!",
-    true,
-    0
-   ],
-   [
-    "DA_TonsOfStatsII",
-    "TONS of Stats!",
-    true,
-    0
-   ]
-  ],
-  "DA_Explosive": [
-   [
-    "DA_ExplosiveGrowthPlus",
-    "Explosive Growth+",
-    true,
-    0
-   ],
-   [
-    "DA_ExplosiveGrowth",
-    "Explosive Growth",
-    true,
-    0
-   ]
-  ],
-  "DA_LateGameS": [
-   [
-    "DA_LateGameScaling",
-    "Late Game Scaling",
-    true,
-    0
-   ],
-   [
-    "DA_LateGameSpecialist",
-    "Late Game Specialist",
-    true,
-    0
-   ]
-  ],
-  "DA_PlotArmor": [
-   [
-    "DA_PlotArmor",
-    "Plot Armor",
-    true,
-    0
-   ]
-  ],
-  "DA_GoodForSo": [
-   [
-    "DA_GoodForSomethingI",
-    "Good For Something I",
-    true,
-    0
-   ]
-  ],
-  "DA_Shimmersc": [
-   [
-    "DA_ShimmerscaleEssence",
-    "Shimmerscale Essence",
-    true,
-    0
-   ]
-  ],
-  "DA_HealingOr": [
-   [
-    "DA_HealingOrbsI",
-    "Healing Orbs I",
-    true,
-    0
-   ],
-   [
-    "DA_HealingOrbsII",
-    "Healing Orbs II",
     true,
     0
    ]
@@ -10718,152 +12895,10 @@
     0
    ]
   ],
-  "DA_PortableF": [
-   [
-    "DA_PortableForge",
-    "Portable Forge",
-    true,
-    0
-   ]
-  ],
-  "DA_CallToCha": [
-   [
-    "DA_CallToChaos",
-    "Call To Chaos",
-    true,
-    0
-   ]
-  ],
-  "DA_TraitLadd": [
-   [
-    "DA_TraitLadder",
-    "Trait Ladder",
-    true,
-    0
-   ]
-  ],
-  "DA_Challenge": [
-   [
-    "DA_ChallengersGrace",
-    "Challenger's Grace",
-    true,
-    0
-   ]
-  ],
-  "DA_OneTwoFiv": [
-   [
-    "DA_OneTwoFive",
-    "One, Two, Five!",
-    true,
-    0
-   ]
-  ],
   "DA_18_FaeTra": [
    [
     "DA_18_FaeTraitAugment",
     "Embiggen",
-    true,
-    0
-   ]
-  ],
-  "DA_Epoch": [
-   [
-    "DA_Epoch",
-    "Epoch",
-    true,
-    0
-   ]
-  ],
-  "DA_Replicati": [
-   [
-    "DA_Replication",
-    "Replication",
-    true,
-    0
-   ]
-  ],
-  "DA_FeelingLu": [
-   [
-    "DA_FeelingLucky",
-    "Feeling Lucky",
-    true,
-    0
-   ]
-  ],
-  "DA_Hustler": [
-   [
-    "DA_Hustler",
-    "Hustler",
-    true,
-    0
-   ]
-  ],
-  "DA_CryMeARiv": [
-   [
-    "DA_CryMeARiver",
-    "Cry Me A River",
-    true,
-    0
-   ]
-  ],
-  "DA_Augmented": [
-   [
-    "DA_AugmentedPower",
-    "Augmented Power",
-    true,
-    0
-   ]
-  ],
-  "DA_ItsMeBaby": [
-   [
-    "DA_ItsMeBaby",
-    "It's Me, Baby",
-    true,
-    0
-   ]
-  ],
-  "DA_QuickStre": [
-   [
-    "DA_QuickStreaks",
-    "Quick Streaks",
-    true,
-    0
-   ]
-  ],
-  "DA_NestingAn": [
-   [
-    "DA_NestingAnvils",
-    "Nesting Anvils",
-    true,
-    0
-   ],
-   [
-    "DA_NestingAnvilsPlus",
-    "Nesting Anvils+",
-    true,
-    0
-   ]
-  ],
-  "DA_BigGrabBa": [
-   [
-    "DA_BigGrabBag",
-    "Big Grab Bag",
-    true,
-    0
-   ]
-  ],
-  "DA_GainGold": [
-   [
-    "DA_GainGold",
-    "Gain 21 Gold",
-    true,
-    0
-   ]
-  ],
-  "DA_Recombobu": [
-   [
-    "DA_Recombobulator",
-    "Recombobulator",
     true,
     0
    ]
@@ -10876,148 +12911,10 @@
     0
    ]
   ],
-  "DA_MaxBuild": [
-   [
-    "DA_MaxBuild",
-    "Max Build",
-    true,
-    0
-   ]
-  ],
-  "DA_SlamminPl": [
-   [
-    "DA_SlamminPlus",
-    "Slammin'+",
-    true,
-    0
-   ]
-  ],
-  "DA_SilverSpo": [
-   [
-    "DA_SilverSpoon",
-    "Silver Spoon",
-    true,
-    0
-   ]
-  ],
-  "DA_DeadlierC": [
-   [
-    "DA_DeadlierCaps",
-    "Deadlier Caps",
-    true,
-    0
-   ]
-  ],
-  "DA_MoneyHung": [
-   [
-    "DA_MoneyHungryPlus",
-    "Money Hungry+",
-    true,
-    0
-   ],
-   [
-    "DA_MoneyHungry_NotBroken",
-    "Money Hungry",
-    true,
-    0
-   ]
-  ],
-  "DA_Dummify": [
-   [
-    "DA_Dummify",
-    "Dummify",
-    true,
-    0
-   ]
-  ],
-  "DA_YoungAndW": [
-   [
-    "DA_YoungAndWildAndFree",
-    "Young and Wild and Free",
-    true,
-    0
-   ]
-  ],
-  "DA_MoneyMons": [
-   [
-    "DA_MoneyMonsoon",
-    "Money Monsoon",
-    true,
-    0
-   ]
-  ],
-  "DA_BacklineB": [
-   [
-    "DA_BacklineBlueprint",
-    "Backline Blueprint",
-    true,
-    0
-   ]
-  ],
-  "DA_BirthdayR": [
-   [
-    "DA_BirthdayReunion",
-    "Birthday Reunion",
-    true,
-    0
-   ]
-  ],
   "DA_18_LuxAug": [
    [
     "DA_18_LuxAugmentII",
     "Master of All Origins",
-    true,
-    0
-   ]
-  ],
-  "DA_Warpath": [
-   [
-    "DA_Warpath",
-    "Warpath",
-    true,
-    0
-   ]
-  ],
-  "DA_LegionOfT": [
-   [
-    "DA_LegionOfThrees",
-    "Legion Of Threes",
-    true,
-    0
-   ]
-  ],
-  "DA_SilverDes": [
-   [
-    "DA_SilverDestinyPlus",
-    "Silver Destiny+",
-    true,
-    0
-   ],
-   [
-    "DA_SilverDestiny",
-    "Silver Destiny",
-    true,
-    0
-   ],
-   [
-    "DA_SilverDestinyPlusPlus",
-    "Silver Destiny++",
-    true,
-    0
-   ]
-  ],
-  "DA_PatienceI": [
-   [
-    "DA_PatienceIsAVirtue",
-    "Patience Is A Virtue",
-    true,
-    0
-   ]
-  ],
-  "DA_HardCommi": [
-   [
-    "DA_HardCommit",
-    "Hard Commit",
     true,
     0
    ]
@@ -11030,134 +12927,6 @@
     0
    ]
   ],
-  "DA_TheGolden": [
-   [
-    "DA_TheGoldenDragon",
-    "The Golden Dragon",
-    true,
-    0
-   ]
-  ],
-  "DA_IronAsset": [
-   [
-    "DA_IronAssets",
-    "Iron Assets",
-    true,
-    0
-   ]
-  ],
-  "DA_GildedSte": [
-   [
-    "DA_GildedSteel",
-    "Gilded Steel",
-    true,
-    0
-   ]
-  ],
-  "DA_RadiantRe": [
-   [
-    "DA_RadiantRelic",
-    "Radiant Relics",
-    true,
-    0
-   ]
-  ],
-  "DA_EpochPlus": [
-   [
-    "DA_EpochPlus",
-    "Epoch+",
-    true,
-    0
-   ]
-  ],
-  "DA_URF": [
-   [
-    "DA_URF",
-    "U.R.F",
-    true,
-    0
-   ]
-  ],
-  "DA_LuxurySub": [
-   [
-    "DA_LuxurySubscription",
-    "Luxury Subscription",
-    true,
-    0
-   ]
-  ],
-  "DA_PromisedP": [
-   [
-    "DA_PromisedProtection",
-    "Promised Protection",
-    true,
-    0
-   ]
-  ],
-  "DA_TwinGuard": [
-   [
-    "DA_TwinGuardians",
-    "Twin Guardians",
-    true,
-    0
-   ]
-  ],
-  "DA_ForgedInS": [
-   [
-    "DA_ForgedInStrength",
-    "Forged In Strength",
-    true,
-    0
-   ]
-  ],
-  "DA_ArcaneVik": [
-   [
-    "DA_ArcaneViktory",
-    "Arcane Viktor-y",
-    true,
-    0
-   ]
-  ],
-  "DA_BackupBow": [
-   [
-    "DA_BackupBows",
-    "Backup Bows",
-    true,
-    0
-   ]
-  ],
-  "DA_CraftedCr": [
-   [
-    "DA_CraftedCrafting",
-    "Crafted Crafting",
-    true,
-    0
-   ]
-  ],
-  "DA_SliceOfLi": [
-   [
-    "DA_SliceOfLife",
-    "Slice of Life",
-    true,
-    0
-   ]
-  ],
-  "DA_Clockwork": [
-   [
-    "DA_ClockworkAccelerator",
-    "Clockwork Accelerator",
-    true,
-    0
-   ]
-  ],
-  "DA_SmallGrab": [
-   [
-    "DA_SmallGrabBag",
-    "Small Grab Bag",
-    true,
-    0
-   ]
-  ],
   "DA_18_Blosso": [
    [
     "DA_18_BlossomTraitAugment",
@@ -11166,74 +12935,10 @@
     0
    ]
   ],
-  "DA_Frontline": [
-   [
-    "DA_FrontlineFoundation",
-    "Frontline Foundation",
-    true,
-    0
-   ]
-  ],
-  "DA_WandOverf": [
-   [
-    "DA_WandOverflow",
-    "Wand Overflow",
-    true,
-    0
-   ]
-  ],
-  "DA_SoulAwake": [
-   [
-    "DA_SoulAwakening",
-    "Soul Awakening",
-    true,
-    0
-   ]
-  ],
-  "DA_Expeditio": [
-   [
-    "DA_Expedition",
-    "Expedition",
-    true,
-    0
-   ]
-  ],
   "DA_18_Infern": [
    [
     "DA_18_InfernoTraitAugment",
     "Flame On",
-    true,
-    0
-   ]
-  ],
-  "DA_KickStart": [
-   [
-    "DA_KickStart",
-    "Kick Start",
-    true,
-    0
-   ]
-  ],
-  "DA_Caretaker": [
-   [
-    "DA_CaretakersFavor",
-    "Caretaker's Favor",
-    true,
-    0
-   ]
-  ],
-  "DA_Seraphims": [
-   [
-    "DA_SeraphimsStaff",
-    "Seraphim's Staff",
-    true,
-    0
-   ]
-  ],
-  "DA_Staffsmit": [
-   [
-    "DA_Staffsmith",
-    "Staffsmith",
     true,
     0
    ]
@@ -11258,246 +12963,10 @@
     0
    ]
   ],
-  "DA_Celestial": [
-   [
-    "DA_CelestialBlessingII",
-    "Celestial Blessing II",
-    true,
-    0
-   ],
-   [
-    "DA_CelestialBlessingIII",
-    "Celestial Blessing III",
-    true,
-    0
-   ],
-   [
-    "DA_CelestialBlessingI",
-    "Celestial Blessing I",
-    true,
-    0
-   ]
-  ],
-  "DA_RadiantRa": [
-   [
-    "DA_RadiantRascal",
-    "Radiant Rascal",
-    true,
-    0
-   ]
-  ],
-  "DA_Exclusive": [
-   [
-    "DA_ExclusiveCustomization",
-    "Exclusive Customization",
-    true,
-    0
-   ]
-  ],
-  "DA_DeadlierB": [
-   [
-    "DA_DeadlierBlades",
-    "Deadlier Blades",
-    true,
-    0
-   ]
-  ],
-  "DA_Flexible": [
-   [
-    "DA_Flexible",
-    "Flexible",
-    true,
-    0
-   ]
-  ],
-  "DA_FlowingTe": [
-   [
-    "DA_FlowingTears",
-    "Flowing Tears",
-    true,
-    0
-   ]
-  ],
-  "DA_Bodyguard": [
-   [
-    "DA_BodyguardTraining",
-    "Bodyguard Training",
-    true,
-    0
-   ]
-  ],
-  "DA_HeartOfSt": [
-   [
-    "DA_HeartOfSteel",
-    "Heart of Steel",
-    true,
-    0
-   ]
-  ],
-  "DA_GoldenEgg": [
-   [
-    "DA_GoldenEgg",
-    "The Golden Egg",
-    true,
-    0
-   ]
-  ],
-  "DA_ComebackS": [
-   [
-    "DA_ComebackStory",
-    "Comeback Story",
-    true,
-    0
-   ]
-  ],
-  "DA_CookingPo": [
-   [
-    "DA_CookingPot",
-    "Cooking Pot",
-    true,
-    0
-   ]
-  ],
-  "DA_PandorasB": [
-   [
-    "DA_PandorasBench",
-    "Pandora's Bench",
-    true,
-    0
-   ]
-  ],
-  "DA_18_Weight": [
-   [
-    "DA_18_WeightTheWorth",
-    "Weight The Worth",
-    true,
-    0
-   ]
-  ],
-  "DA_CommerceC": [
-   [
-    "DA_CommerceCore",
-    "Commerce Core",
-    true,
-    0
-   ]
-  ],
-  "DA_CarveAPat": [
-   [
-    "DA_CarveAPath",
-    "Carve a Path",
-    true,
-    0
-   ]
-  ],
-  "DA_InfinityP": [
-   [
-    "DA_InfinityProtection",
-    "Infinity Protection",
-    true,
-    0
-   ]
-  ],
-  "DA_OneBuffTw": [
-   [
-    "DA_OneBuffTwoBuff",
-    "One Buff Two Buff",
-    true,
-    0
-   ]
-  ],
-  "DA_CalledSho": [
-   [
-    "DA_CalledShot",
-    "Called Shot",
-    true,
-    0
-   ]
-  ],
-  "DA_TheTower": [
-   [
-    "DA_TheTower",
-    "The Tower",
-    true,
-    0
-   ]
-  ],
-  "DA_BirthdayP": [
-   [
-    "DA_BirthdayPresent",
-    "Birthday Present",
-    true,
-    0
-   ]
-  ],
-  "DA_FindYourC": [
-   [
-    "DA_FindYourCenter",
-    "Find Your Center",
-    true,
-    0
-   ]
-  ],
   "DA_18_Spryki": [
    [
     "DA_18_SprykinAugment",
     "Small Furry Friend",
-    true,
-    0
-   ]
-  ],
-  "DA_NoScoutNo": [
-   [
-    "DA_NoScoutNoPivot",
-    "NO SCOUT NO PIVOT",
-    true,
-    0
-   ]
-  ],
-  "DA_HardBarga": [
-   [
-    "DA_HardBargain",
-    "Hard Bargain",
-    true,
-    0
-   ]
-  ],
-  "DA_GiantAndM": [
-   [
-    "DA_GiantAndMighty",
-    "Giant and Mighty",
-    true,
-    0
-   ]
-  ],
-  "DA_ItemGrabB": [
-   [
-    "DA_ItemGrabBag",
-    "Item Grab Bag I",
-    true,
-    0
-   ]
-  ],
-  "DA_FutureFoc": [
-   [
-    "DA_FutureFocused",
-    "Future Focused",
-    true,
-    0
-   ]
-  ],
-  "DA_BaronsLai": [
-   [
-    "DA_BaronsLair",
-    "Baron's Lair",
-    true,
-    0
-   ]
-  ],
-  "DA_SpiritOfR": [
-   [
-    "DA_SpiritOfRedemption",
-    "Spirit Of Redemption",
     true,
     0
    ]
