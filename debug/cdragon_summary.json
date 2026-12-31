@@ -28,7 +28,7 @@
     "DA_Kobuko19"
    ],
    "traits": 50,
-   "augments": 354,
+   "augments": 353,
    "items": 172
   },
   {
@@ -54,7 +54,7 @@
     "DA_Kobuko19"
    ],
    "traits": 50,
-   "augments": 354,
+   "augments": 353,
    "items": 172
   },
   {
@@ -4989,14 +4989,6 @@
    [
     "DA_ThreeStepsAhead",
     "Three Steps Ahead",
-    true,
-    0
-   ]
-  ],
-  "DA_ZZRotAugm": [
-   [
-    "DA_ZZRotAugment",
-    "Zz'Rot Portal",
     true,
     0
    ]
@@ -12967,6 +12959,14 @@
    [
     "DA_18_SprykinAugment",
     "Small Furry Friend",
+    true,
+    0
+   ]
+  ],
+  "DA_ZZRotAugm": [
+   [
+    "DA_ZZRotAugment",
+    "Zz'Rot Portal",
     true,
     0
    ]
